@@ -1,0 +1,4 @@
+"record_id","parent_id","label","older_boundary","younger_boundary","unit"
+"T01","E-MESOZOIC","Cretaceous","145","66","Ma"
+"T02","E-MESOZOIC","Jurassic","201","145","Ma"
+"T03","E-MESOZOIC","Triassic","252","201","Ma"

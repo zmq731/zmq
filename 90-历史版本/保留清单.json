@@ -1,0 +1,845 @@
+{
+  "base_commit": "9200e2a0d2ca92a869b2e16279640c7526fdfc5e",
+  "files": [
+    {
+      "original_path": ".github/workflows/style-system.yml",
+      "archive_path": "90-历史版本/2026-12-09-修订前/.github/workflows/style-system.yml",
+      "sha256": "e685a7ef02cf6f344a01a01d490edc07758140642519f5b470ac4b77110bd2bd"
+    },
+    {
+      "original_path": ".gitignore",
+      "archive_path": "90-历史版本/2026-12-09-修订前/.gitignore",
+      "sha256": "818d5d34fdf317d8aca2ab783de495b2f701ad075bc5a0f316b319349ebd2768"
+    },
+    {
+      "original_path": "01-信息图形数据逻辑/01-编年型信息图形概念定义.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/01-信息图形数据逻辑/01-编年型信息图形概念定义.md",
+      "sha256": "b054517c26f6c9127e2fdff9cfdb151296a4c296624dc47594cc32798ca7bb77"
+    },
+    {
+      "original_path": "01-信息图形数据逻辑/02-层级型信息图形概念定义.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/01-信息图形数据逻辑/02-层级型信息图形概念定义.md",
+      "sha256": "b3277a9383d819133c0676f827cc285be8255ba073e0caf499f36ec485fcc40b"
+    },
+    {
+      "original_path": "01-信息图形数据逻辑/03-编目型信息图形概念定义.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/01-信息图形数据逻辑/03-编目型信息图形概念定义.md",
+      "sha256": "34827e3a3e742a27a3595e2c13ff8478da26d0c68dd836638494a65db9387c9e"
+    },
+    {
+      "original_path": "01-信息图形数据逻辑/04-字母表型信息图形概念定义.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/01-信息图形数据逻辑/04-字母表型信息图形概念定义.md",
+      "sha256": "44c5f82d347774f65c4cd02529e319809b2211f52367b536706487070109a5eb"
+    },
+    {
+      "original_path": "01-信息图形数据逻辑/05-地理图形信息图形概念定义.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/01-信息图形数据逻辑/05-地理图形信息图形概念定义.md",
+      "sha256": "1a3df3d5b09c952f77f96c83f86e1bd6d6dc53f2607d7d043046b3c6d1350e35"
+    },
+    {
+      "original_path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z01-塑料生命周期/分析.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z01-塑料生命周期/分析.md",
+      "sha256": "782ea59c77ed287c59ca08dc1b03033921077fd60502365e6bd6b251557358f8"
+    },
+    {
+      "original_path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z01-塑料生命周期/原图来源.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z01-塑料生命周期/原图来源.md",
+      "sha256": "822683e55378ce2314f0dbeeefd62cb2946f1cfa7ae9f5321d1db02cd7bd1c9f"
+    },
+    {
+      "original_path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z01-塑料生命周期/基础数据摘录与字典.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z01-塑料生命周期/基础数据摘录与字典.md",
+      "sha256": "49f29f667eb51fdb2207ae65e8b9a1e921dbab6a51189428fd85e6e55995e430"
+    },
+    {
+      "original_path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z04-Minard行军图/分析.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z04-Minard行军图/分析.md",
+      "sha256": "f73ff90f59325c04448e34a5c4c442cc8150a10e4536a99adfb9696bf0c0ad5c"
+    },
+    {
+      "original_path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z04-Minard行军图/原图来源.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z04-Minard行军图/原图来源.md",
+      "sha256": "5973dc22ce03c3d261a5677ed81de63075a9cbaca9e6ab3228c4fc7041ea0e54"
+    },
+    {
+      "original_path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z04-Minard行军图/基础数据摘录与字典.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z04-Minard行军图/基础数据摘录与字典.md",
+      "sha256": "b40ee0c782f9836102c324e70dddb922922e6aa9875cc68dd5c4691a1197102f"
+    },
+    {
+      "original_path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/01-混合型-Mixed-Charts/案例/README.md",
+      "sha256": "eefad48e621cfce597f78d53adea5a0891eb1e5d87f831003a60afd8dfd86613"
+    },
+    {
+      "original_path": "02-信息图形类型案例/01-混合型-Mixed-Charts/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/01-混合型-Mixed-Charts/说明.md",
+      "sha256": "9bfbd898129848b19e7b8ff70e334832a133092d927abd5c7be24b0a3a377217"
+    },
+    {
+      "original_path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-Z03-AZ回收指南/分析.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-Z03-AZ回收指南/分析.md",
+      "sha256": "625fafcfcec67d87073022a2c77518da51fb5c59a8ad15b8cb759809bd53be61"
+    },
+    {
+      "original_path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-Z03-AZ回收指南/原图来源.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-Z03-AZ回收指南/原图来源.md",
+      "sha256": "c5696cbcc05ac4883248b5629e4a330a69ab18fd87c2a43c2f046a021fa6dc8c"
+    },
+    {
+      "original_path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-Z03-AZ回收指南/基础数据摘录与字典.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-Z03-AZ回收指南/基础数据摘录与字典.md",
+      "sha256": "c81ed84e1c1132741db407a782df0e09f00f2bebdbf26097315745cbd5620d52"
+    },
+    {
+      "original_path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/02-文字型列表型-Informational-List/案例/README.md",
+      "sha256": "43214a337d2c5018c6ca2946c0d52ff84f00256c09e2d23e524880b9c8fbe978"
+    },
+    {
+      "original_path": "02-信息图形类型案例/02-文字型列表型-Informational-List/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/02-文字型列表型-Informational-List/说明.md",
+      "sha256": "efc3271cbc42a2e0238d86b6a3160c7429f66183c411394b7e86b99967744b9f"
+    },
+    {
+      "original_path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-Z02-地质年代表/分析.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-Z02-地质年代表/分析.md",
+      "sha256": "5746c3db555913a2a6721e21ba00bd6d559391efe968645703d4e7ec8541b305"
+    },
+    {
+      "original_path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-Z02-地质年代表/原图来源.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-Z02-地质年代表/原图来源.md",
+      "sha256": "86e85e1640531b7da12375aa37a453a05dcce7b26320698e771245eb0bbc7ded"
+    },
+    {
+      "original_path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-Z02-地质年代表/基础数据摘录与字典.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-Z02-地质年代表/基础数据摘录与字典.md",
+      "sha256": "a4aa3f40231789ef7eca9aeadf2024347827041f3e998ce7a88d17c7edca5cc6"
+    },
+    {
+      "original_path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/03-时间轴型-Timeline/案例/README.md",
+      "sha256": "8d49cf33d3a05d204735a733acaf885c22e012d2e980b48a251e9d0ee9a39d3c"
+    },
+    {
+      "original_path": "02-信息图形类型案例/03-时间轴型-Timeline/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/03-时间轴型-Timeline/说明.md",
+      "sha256": "76e47c2116f572d796240d61bc93bdfedd728b2423ca3a969ead2647b11bf5d8"
+    },
+    {
+      "original_path": "02-信息图形类型案例/04-示意图型-How-to/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/04-示意图型-How-to/案例/README.md",
+      "sha256": "6d5b37bf42ebae15aca7c22e746662219503fe9e5f30e1101155a7ac804a2797"
+    },
+    {
+      "original_path": "02-信息图形类型案例/04-示意图型-How-to/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/04-示意图型-How-to/说明.md",
+      "sha256": "bcadf2c63282f209f62a067f55172516914087aa0dfa2a840e37a59ab631725a"
+    },
+    {
+      "original_path": "02-信息图形类型案例/05-流程图型-Process/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/05-流程图型-Process/案例/README.md",
+      "sha256": "dbb93ebd2eed241e6cdcac00a4997f8d0eef304f314aedcb39adb0a9cb7431ae"
+    },
+    {
+      "original_path": "02-信息图形类型案例/05-流程图型-Process/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/05-流程图型-Process/说明.md",
+      "sha256": "9387f38d0e37d091952648750160df0af61ebbb35e5c9770d199cd813e205976"
+    },
+    {
+      "original_path": "02-信息图形类型案例/06-比较型-Comparison/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/06-比较型-Comparison/案例/README.md",
+      "sha256": "6a7cec43eb13d36e23cdf4851e50c622cb7767357d18dd756368e5ecd84d4a23"
+    },
+    {
+      "original_path": "02-信息图形类型案例/06-比较型-Comparison/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/06-比较型-Comparison/说明.md",
+      "sha256": "260865e3655817d0494328eee085c0f7b923f31b219b65d316848a69c9b5b677"
+    },
+    {
+      "original_path": "02-信息图形类型案例/07-地标型-Location/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/07-地标型-Location/案例/README.md",
+      "sha256": "cad0d8691829d0ae6746288b5d61e29b2cb051ddd5ef0a433f186f3d069a5586"
+    },
+    {
+      "original_path": "02-信息图形类型案例/07-地标型-Location/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/07-地标型-Location/说明.md",
+      "sha256": "f012a0dec47244a6dca42079c3c4e1576eed0070841f93fb5ca3758bb06402cc"
+    },
+    {
+      "original_path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/08-图片式-Photo-graphic/案例/README.md",
+      "sha256": "43b83503b832d31b5d0edee5d6ba3717f1a82756493f7f7f50a8880967115c3d"
+    },
+    {
+      "original_path": "02-信息图形类型案例/08-图片式-Photo-graphic/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/08-图片式-Photo-graphic/说明.md",
+      "sha256": "2681eb25d9bae4167800bc0253bd33cac96c8f88fedbed2d27eed28579d66174"
+    },
+    {
+      "original_path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/09-层级表现型-Hierarchical/案例/README.md",
+      "sha256": "dc6c9f5642ca51d31a5c70bcd71da1c216d3eda4648ef6a6beaaf063c645c798"
+    },
+    {
+      "original_path": "02-信息图形类型案例/09-层级表现型-Hierarchical/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/09-层级表现型-Hierarchical/说明.md",
+      "sha256": "45c84e70961627caa3f4fc485367fcd38a5a1b87d17d8dde705cee94af683a25"
+    },
+    {
+      "original_path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/10-单一图表型-Single-Chart/案例/README.md",
+      "sha256": "94b5844f8813a172e19085e69a9d9fe367b12b3c78f350be3222270700051f82"
+    },
+    {
+      "original_path": "02-信息图形类型案例/10-单一图表型-Single-Chart/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/10-单一图表型-Single-Chart/说明.md",
+      "sha256": "921d778617b350e6ad3150b0e2c51597d5ce18716d973ff670b1a6fa7cbf034b"
+    },
+    {
+      "original_path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/README.md",
+      "sha256": "1a4fe73f66cff1f208d079526692a421b96c49fc7f8d559413a9a47b79fdb773"
+    },
+    {
+      "original_path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/11-文字可视化-Visualized-Text/说明.md",
+      "sha256": "66319e059d6809c9930ed5bfdb2235c2bb17f0fa5e9137161f32a7f303b266ba"
+    },
+    {
+      "original_path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/12-解剖型-Anatomical/案例/README.md",
+      "sha256": "741b2c88d84ca66da2a5eab2a80d14fbbf75e71b04588b34c006736ed5152537"
+    },
+    {
+      "original_path": "02-信息图形类型案例/12-解剖型-Anatomical/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/12-解剖型-Anatomical/说明.md",
+      "sha256": "25caa0be9c0619b4cfb3999b5bbb2a7b4847cd398b8eec789fac08296d1ce386"
+    },
+    {
+      "original_path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/README.md",
+      "sha256": "632303602d1ebeb59f8bdb42c24ca80de83f987c4e0f6d27ec27ef55b2bd6221"
+    },
+    {
+      "original_path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/13-视觉简历-Visual-Resume/说明.md",
+      "sha256": "f3767d6d01b0929734a0add05cd3a91ecef9cfd49694f022a36c392425e0f331"
+    },
+    {
+      "original_path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/14-手稿型-Hand-drawn/案例/README.md",
+      "sha256": "171e280b3d9761e8192e607ee11d54f269ff075989701baf6adea993a5da5b64"
+    },
+    {
+      "original_path": "02-信息图形类型案例/14-手稿型-Hand-drawn/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/14-手稿型-Hand-drawn/说明.md",
+      "sha256": "cfcec207a565285298ea9daa66b469f78240fcc9a871a3403459117e1975d21f"
+    },
+    {
+      "original_path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/README.md",
+      "sha256": "4ac350e219700261e4768ccdc776599159df626b0d9804946f415f6e0170974f"
+    },
+    {
+      "original_path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/15-编年编目复合型-Hybrid/说明.md",
+      "sha256": "e214276a20397ce88e2d2d9ce1c1d50093c98e672c810c70066631ff845d5def"
+    },
+    {
+      "original_path": "02-信息图形类型案例/16-三维型-3D/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/16-三维型-3D/案例/README.md",
+      "sha256": "fe64588e44758976cca66f23bd1e00540c204b4a7de0ceb9e4528a6ea47b3603"
+    },
+    {
+      "original_path": "02-信息图形类型案例/16-三维型-3D/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/16-三维型-3D/说明.md",
+      "sha256": "c3018ba2213442b674b1f7ebc5aa470b1d16c16c4f2ec88f81f7c728341ef371"
+    },
+    {
+      "original_path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/README.md",
+      "sha256": "3d08f4eeb960782e1cbe3533643a2a672a23bde74583dda28fed159c7ae2507b"
+    },
+    {
+      "original_path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/17-词云信息图-Word-Cloud/说明.md",
+      "sha256": "cae53b2ba23b1f873be2d83c61d4253c300282ad0bdebad7aab082f859983ec6"
+    },
+    {
+      "original_path": "02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/CASE-Z05-ISOTYPE婚姻统计/分析.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/CASE-Z05-ISOTYPE婚姻统计/分析.md",
+      "sha256": "ab48954012319ce4fd25d8648eda9a76caeab01989fee54d182ff9458da55c6b"
+    },
+    {
+      "original_path": "02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/CASE-Z05-ISOTYPE婚姻统计/原图来源.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/CASE-Z05-ISOTYPE婚姻统计/原图来源.md",
+      "sha256": "47fe1435cd3994e9da37c430998cf90d310c1fced614c8a0ab3566a32606317c"
+    },
+    {
+      "original_path": "02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/CASE-Z05-ISOTYPE婚姻统计/基础数据摘录与字典.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/CASE-Z05-ISOTYPE婚姻统计/基础数据摘录与字典.md",
+      "sha256": "12155ed55f9cb2db95b42768fc0f04f33a2f8d73d73727bbd681e9c3cc9bbebe"
+    },
+    {
+      "original_path": "02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/README.md",
+      "sha256": "778e1a23113e8775e0dd8b4cf4c3748ab6bd5b9b19012681618638d8a41b105d"
+    },
+    {
+      "original_path": "02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/说明.md",
+      "sha256": "14c67bc153d641e4b512e35c2a86d0ece6f6982354d4a5a1a9e0c554a6c6d7d1"
+    },
+    {
+      "original_path": "02-信息图形类型案例/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/README.md",
+      "sha256": "bc2d4f8f0dd3e3299e22accf59516adebd3feff63b1ca9f079e02ae4811a8fb7"
+    },
+    {
+      "original_path": "02-信息图形类型案例/案例分析模板.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/案例分析模板.md",
+      "sha256": "a8d0daf1fdffe336b48a58e87ac1c9bbad9627f7936c3d00b201636398f4d3bc"
+    },
+    {
+      "original_path": "02-信息图形类型案例/案例录入与回写规范.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/案例录入与回写规范.md",
+      "sha256": "fa1a7f5c08f114c5d85824a85334b79c666a35ebf739cfd40c20d9215b4fb091"
+    },
+    {
+      "original_path": "02-信息图形类型案例/案例索引.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/02-信息图形类型案例/案例索引.md",
+      "sha256": "29f2e2ca332e499baa43df9e709b64a3a1cad1dba26e67ccf7fccff01aa609dc"
+    },
+    {
+      "original_path": "03-方法与维护/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/03-方法与维护/README.md",
+      "sha256": "2aa8cc66243479de43009f95bbf20e0a04da3a7936dbde444e0aa3fb638e08ed"
+    },
+    {
+      "original_path": "03-方法与维护/原子字段与叙事组合.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/03-方法与维护/原子字段与叙事组合.md",
+      "sha256": "bb441b55e2835cbfbbffa3bc7f8d0e49538ca4c9e04bb417411fccfb4cfb1316"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/00-Gestalt概念与规则总览.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/00-Gestalt概念与规则总览.md",
+      "sha256": "fd6acbdccd5d543b332e75eb99bebf073c7c9ea349bbad3c848bc94adad6692a"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G01-Proximity.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G01-Proximity.md",
+      "sha256": "9281b9a1e3230d5b16800991949ea585400377e8d50f379ea24bd3dd9acf163b"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G02-Similarity.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G02-Similarity.md",
+      "sha256": "8e80a6e0589682b1cb083b2bf01ff5bd20316d39ec7edc5072dc4b4f14a8b4ce"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G03-Good-Continuation.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G03-Good-Continuation.md",
+      "sha256": "de8ab010dc82097b3569d49be382a6498863014f92e630d13f2223b266a448a2"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G04-Closure.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G04-Closure.md",
+      "sha256": "a9ab2ca1918ae3e8dc63554196f1fd5a469fc6af6ef05e928e16e092b04bc4c6"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G05-Common-Fate.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G05-Common-Fate.md",
+      "sha256": "fc86e970eb4a097df4d470b5bfc6da5629b5bbd643bd1c02b1325da80785d925"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G06-Common-Region.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G06-Common-Region.md",
+      "sha256": "f215b426e70b14178c0ade5d1e2bb1280bda61e3bd667a0f7e4107eeb53a12ff"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G07-Connectedness.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G07-Connectedness.md",
+      "sha256": "81b19aad6536b5668a5c3548c7fb1a63bab52a001bc0129514e3e780c7c034d9"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G08-Symmetry.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G08-Symmetry.md",
+      "sha256": "aa8daa0de4a51e5cff5c97e729b3a4f03eb6bed92c5b82be05887235b803f28e"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G09-Figure–Ground.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G09-Figure–Ground.md",
+      "sha256": "0fd179f3561383f951a6909d5d1df1e2964acf1c8531d0c2236b9636ef90cf63"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G10-Prägnanz.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G10-Prägnanz.md",
+      "sha256": "dc98811c85442d347e669718f7707747409f616b0a656dd1d473c4beeb9d02a0"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G11-Parallelism.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G11-Parallelism.md",
+      "sha256": "3ad686e0a6fa79312ad683aef74d259f8dd78ffb7cf6753856886d9c0189a093"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/G12-Synchrony.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/G12-Synchrony.md",
+      "sha256": "c352776803d7c72fdaae723e67d6129364d5e83133b87605cbded5ace746b93d"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/01-规则定义/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/01-规则定义/README.md",
+      "sha256": "6753e0961e6ad90df419bce976a621c757fc02f92ba75ef000e2892244b08d0c"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/02-案例分析/公开案例观察.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/02-案例分析/公开案例观察.md",
+      "sha256": "46b56bc295de7b4367ef6bc5d284d4e74e54f6c8fe33068f9a60efc825f0d5cd"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/02-案例分析/案例记录表.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/02-案例分析/案例记录表.md",
+      "sha256": "551b7b1bee0c4512f77d0873a309885740a28ce1aff8379a717f18aebe838610"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/03-设计实践/实践记录表.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/03-设计实践/实践记录表.md",
+      "sha256": "bde84ccee741c91a83efb3426d49afae69ec89ae8f69586b23591ae922082ab7"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/04-参考资料/参考文献.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/04-参考资料/参考文献.md",
+      "sha256": "021f3125f9b7308a9e0b0034d1893b7f5451d2922a6e518567e17adec9f58132"
+    },
+    {
+      "original_path": "04-Gestalt视觉组织原则/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/04-Gestalt视觉组织原则/README.md",
+      "sha256": "6457652a37c4e7c3c7b62efb2a94a08303f9f42b2199af241cb024540731cce4"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/01-前期调研/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/01-前期调研/README.md",
+      "sha256": "3c0f175e147faaef9a803cca910c20e4274572cf005252bcb6c2f0ed9f583a50"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/01-前期调研/工作记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/01-前期调研/工作记录.md",
+      "sha256": "5b16dea34e5ea90cddf67ded03061c47b6aeb10642cc2358e1fd8292047e2dc3"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/02-主题内容分析/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/02-主题内容分析/README.md",
+      "sha256": "171920130f68c508081fe28643b3a6adcfbda3d13881d8fa0152f36e10703786"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/02-主题内容分析/工作记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/02-主题内容分析/工作记录.md",
+      "sha256": "18569338483deb044612f1421deba9584901bb364bebd44cfd1a167574e6cef5"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/02-主题内容分析/选题沟通与决策表.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/02-主题内容分析/选题沟通与决策表.md",
+      "sha256": "0e8f82fc21da8aeaf4e337fc031d54f270651464d0de8972259e58317d09a6b0"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/03-数据搜集/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/03-数据搜集/README.md",
+      "sha256": "b35c81bb87396f152db0c2f6107643bdea81fff12a3f12e62a9230ee8457ffee"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/03-数据搜集/公开数据集/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/03-数据搜集/公开数据集/README.md",
+      "sha256": "dda64fa6c224bb963b050e35078938fc7431788fcec5bfb8208477307eb6c8d9"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/03-数据搜集/工作记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/03-数据搜集/工作记录.md",
+      "sha256": "679106478f3e2c5c270844d9b9e23f8dce20779d31800b2e649f24a6de4f5cce"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/03-数据搜集/文本文献/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/03-数据搜集/文本文献/README.md",
+      "sha256": "2141d20f4d6899510149f5e75c3c59d5bb712f22adec7730dfe0b547309f71ca"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/03-数据搜集/自建数据集/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/03-数据搜集/自建数据集/README.md",
+      "sha256": "bcb5af21862b526797cd51cbc413fd6c758297c1640905fa2c070e689a22e7ab"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/04-基础数据集构建/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/04-基础数据集构建/README.md",
+      "sha256": "9ce1da7aa98468cdfb5bbe17c501d31db5d2ab7e555fe306abc89c70956288fb"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/04-基础数据集构建/原始数据/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/04-基础数据集构建/原始数据/README.md",
+      "sha256": "46d660613e339474d6872057f63510909c7aeed39183f1eeafa16168d7c4f3df"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/04-基础数据集构建/工作记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/04-基础数据集构建/工作记录.md",
+      "sha256": "e4588b966cad1d1baca8229f308cbb6df33146e6f0331dabe805b00cf4c87a6c"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/04-基础数据集构建/数据字典/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/04-基础数据集构建/数据字典/README.md",
+      "sha256": "fbaa676ea87ed869144e17dadef7bc696fd1fcd1486e22d0f8ac715effe5eb99"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/04-基础数据集构建/清洗数据/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/04-基础数据集构建/清洗数据/README.md",
+      "sha256": "ea4bfa9734c7a82f0435f0f80ad852a69e68f32de441023f3bb1d7857b3ac991"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/05-叙事框架搭建/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/05-叙事框架搭建/README.md",
+      "sha256": "d925818b43346dfc043d0cbaae6748c9169666f101eb626a650dd525abc2f93f"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/05-叙事框架搭建/字段与命题/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/05-叙事框架搭建/字段与命题/README.md",
+      "sha256": "443798dc48c30ca275f89265ae4f095711842c9cc83224311ee549e928457f37"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/05-叙事框架搭建/字段与命题/叙事矩阵.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/05-叙事框架搭建/字段与命题/叙事矩阵.md",
+      "sha256": "baed590c73edb84798a1672c359ee9b8f4da3538f742c63a1d97ffb91c740440"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/05-叙事框架搭建/工作记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/05-叙事框架搭建/工作记录.md",
+      "sha256": "882146a25e388eb5631b0649a5f5b87b5aac3d099fe261740564f7980b5b5e60"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/06-视觉编码/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/06-视觉编码/README.md",
+      "sha256": "07aff0626a9afe99067e86a93f2eccb7fed07ebe557ad3ea08f4e696e48d6927"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/06-视觉编码/工作记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/06-视觉编码/工作记录.md",
+      "sha256": "b6132c9d2304f41b11f8e01907b37f95b7900f2c4a3f3399d5999e9e0b4fe3a5"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/06-视觉编码/编码方案/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/06-视觉编码/编码方案/README.md",
+      "sha256": "20bcec2640ad4477b6dddf2421b08c9d547be6dccb3cc21907989f0b33bda48a"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/06-视觉编码/编码方案/视觉编码矩阵.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/06-视觉编码/编码方案/视觉编码矩阵.md",
+      "sha256": "238683e667ac4ea706e871d8e43043f6f9c6bdf708b2102fb9228d836162688c"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/07-信息轮盘测试/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/07-信息轮盘测试/README.md",
+      "sha256": "50c75a3b4bd5a46e17926a9ef4e8903caee8c0b0e1a88c8f06ccca417fdd8e66"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/07-信息轮盘测试/工作记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/07-信息轮盘测试/工作记录.md",
+      "sha256": "d5efc971403ecbd03b8c0672bd0e7b5d615a2ef02101dada840b879162917470"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/07-信息轮盘测试/测试记录/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/07-信息轮盘测试/测试记录/README.md",
+      "sha256": "368e709995741ea4f52e71862b52bf4e7d0360a35f0e01ecaee8d89abf2e399e"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/08-设计实施/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/08-设计实施/README.md",
+      "sha256": "9ab3a1e4e86ef3ae5218abb158d0e85b391de7b4c376cebcd2eab0d0112bd5b7"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/08-设计实施/导出文件/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/08-设计实施/导出文件/README.md",
+      "sha256": "ffde2de8c8a8797d2e3e0e975fecbde5158def8073c8f99d48011401ba3c39c5"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/08-设计实施/工作记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/08-设计实施/工作记录.md",
+      "sha256": "05f65575f6d6082339e012372b1db15336dcda99d38a0d8483b17567249cb55f"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/08-设计实施/源文件/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/08-设计实施/源文件/README.md",
+      "sha256": "03230e7bb877397c62f7f343db25f741e416649ab1f9a6ce6ac6f04672f4f43d"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/08-设计实施/草图/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/08-设计实施/草图/README.md",
+      "sha256": "648160512cb6920aa8e265ac41c03b7fe5c980a270b5b72a1820cc30f5834064"
+    },
+    {
+      "original_path": "05-XXX主题信息图形设计/README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/05-XXX主题信息图形设计/README.md",
+      "sha256": "2a6ed54738825da4a1ada708f9cd51e812ba6c750e18035a162275e589cdfb1c"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/00-风格系统说明.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/00-风格系统说明.md",
+      "sha256": "011781ea616cb0bba3b0861224413f50e0953ff3e933aace3feed9edc882c7b3"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/01-风格克隆系统.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/01-风格克隆系统.md",
+      "sha256": "3e6ab3dd7316d1edc1bf8a8a76af031014204e6434e3984d2488a082e2187a68"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/02-网页大模型记忆.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/02-网页大模型记忆.md",
+      "sha256": "e6e536b1e616b6872c3e5d2d19bf07d65e17f44b915b226960f7c53e9a66fdb5"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/03-风格库/00-风格库索引.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/03-风格库/00-风格库索引.md",
+      "sha256": "6ee0744bee8040e9f5cf7df0ed9abd7c19a60edd900d1f72c2a8392bd8f2fbe5"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/style-profile.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/style-profile.json",
+      "sha256": "87900a8e0b31d81ddda8f1f219ee246b95035ba7bcc6b04c41b7af921232f09e"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/几何茶器-教学样例.png",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/几何茶器-教学样例.png",
+      "sha256": "c60021d8e7287ab4e799a0f9d450a2ea5d22b855ae223a356091e4d9ff9b455b"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/几何茶器-教学样例.svg",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/几何茶器-教学样例.svg",
+      "sha256": "c99cad0a5d568098f5de059d4d3b7dabca2b91fdc5b20eb8199f39f7034499c9"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/解析与迁移.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/解析与迁移.md",
+      "sha256": "2b06bdcc7769e584b73a198c71e80d2713bf0cd4f2e3abaab9c13e2988808578"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/风格母版.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/03-风格库/SC-0001-三色几何模板印刷/风格母版.md",
+      "sha256": "800f6e0552011362dca9671ecd6520f1a7244b449af209a6b592a0fa629af4b8"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/03-风格库/风格档案模板.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/03-风格库/风格档案模板.md",
+      "sha256": "5cc1781136b5bed1cbb142a6a2cbc5a367366043bf0ae51d0955350dc1d70258"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/04-字段参数词典.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/04-字段参数词典.md",
+      "sha256": "ab75b6a01821bfb41763fcc0c20d8d6cb117a2806928deca9704226546c2d810"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/05-工具/cli.mjs",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/05-工具/cli.mjs",
+      "sha256": "933d02ce150410b878777e445799f45a7680bc7568d380150ead249ffa42e31c"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/05-工具/core.mjs",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/05-工具/core.mjs",
+      "sha256": "26c40960f3bf00a753e431cc883a49f9a7585fa54105b5a4b2cc8b1d426750f6"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/05-工具/tests/system.test.mjs",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/05-工具/tests/system.test.mjs",
+      "sha256": "0d34a6b2707a7095ac84853c12905caf184376eeb1069e27865f4e5f26dc9848"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/06-校验规范/style-profile.schema.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/06-校验规范/style-profile.schema.json",
+      "sha256": "058e8a37ebd5bed9af6dee0ff10945fe0c3747bca992d4d7d34bdfa0f5501f03"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/infographic/prompt.en.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/infographic/prompt.en.json",
+      "sha256": "d622240b37990b6fac16ec92eaa3f7d2ccdb8ba0c179f7d5076cc9a53da21c33"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/infographic/prompt.natural.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/infographic/prompt.natural.zh.txt",
+      "sha256": "691e9d33cc8f40c54925c77e26b838d18e6de55c825b22d7397ab5a8bc556c85"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/infographic/prompt.simple.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/infographic/prompt.simple.zh.txt",
+      "sha256": "b093d0eda59e775167fffd0ae2f2093a4214a8300d2f6ca70466dbc2e1cd42e0"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/infographic/prompt.zh.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/infographic/prompt.zh.json",
+      "sha256": "bf49c6939a54b5c3c1cd1917ccb128b417e56509427ed746322c9dfe1737bc5d"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/portrait/prompt.en.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/portrait/prompt.en.json",
+      "sha256": "7f0e64452d4f4c7e42de2cba77e29ed5e1b622bfbee6279c72c359f14f588082"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/portrait/prompt.natural.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/portrait/prompt.natural.zh.txt",
+      "sha256": "753c5f343f800cb81e2cd437f656c5d734025c1665e5de73392ea86d5c75589d"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/portrait/prompt.simple.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/portrait/prompt.simple.zh.txt",
+      "sha256": "be3889d99b16fdb9c71b46e3cc8097af3c5e0e80f474207cfea09d2ebf9d9fc6"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/portrait/prompt.zh.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/portrait/prompt.zh.json",
+      "sha256": "02a0f2c83df71c9804f406a79f60477304d318a9071cb9741e093ae727367817"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/poster/prompt.en.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/poster/prompt.en.json",
+      "sha256": "701ad4241d60b5da4409eca900c7319535ce70da77aef9f60884a00f6ca9568b"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/poster/prompt.natural.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/poster/prompt.natural.zh.txt",
+      "sha256": "7f1c1238a6e02a037d97d717d8482400dfceabbc314f653cba3e1b5441902b12"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/poster/prompt.simple.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/poster/prompt.simple.zh.txt",
+      "sha256": "5b5145ddd11f5807a5a6b6223645117b1107f4f0de06beed8cad31b1ff06da02"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/poster/prompt.zh.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/poster/prompt.zh.json",
+      "sha256": "5b3b229d6910c8e4504efa07ac79d9d1cd45e1cb400f0d5d3d9651ac1123aa5c"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/product/prompt.en.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/product/prompt.en.json",
+      "sha256": "7d473306cace83cea11f1e6cc7f22f1bd2053809eceb18397ae32604427c9f18"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/product/prompt.natural.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/product/prompt.natural.zh.txt",
+      "sha256": "e946988ff5aa208bb1369146f892684b547a36958c4a6a41c5f0055d77bb3013"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/product/prompt.simple.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/product/prompt.simple.zh.txt",
+      "sha256": "b8a5ac254220ed152f45ac3687d7afa7425f31245842652579b2b80c365ed529"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/product/prompt.zh.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/product/prompt.zh.json",
+      "sha256": "69afaf6e5d510cd9a72799728c4c0d46eee8ab762c9764efeb11258ae7987866"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/space/prompt.en.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/space/prompt.en.json",
+      "sha256": "9992a4c9829bb6229558f0135ec35a3533d9af6c8c22648b856411c3c0935d6c"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/space/prompt.natural.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/space/prompt.natural.zh.txt",
+      "sha256": "d0e3f41d5b9b669fbc70880a63a3be34a22bbd4904fc13c68037788c2d57c7c7"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/space/prompt.simple.zh.txt",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/space/prompt.simple.zh.txt",
+      "sha256": "5aa088d98e9c1909086324005b7d68bc67f081838112abc8c594cd56fb2d64a2"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/outputs/space/prompt.zh.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/outputs/space/prompt.zh.json",
+      "sha256": "1e0eae6694d72302822d84b7c1cb9ef9789c6b21eabd2faebc3a3bcf76c2fae6"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/requests/infographic.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/requests/infographic.json",
+      "sha256": "11f245a25a02d9ba52a5cc15e86703281df0956f78b62ba403cf30442ee03d4e"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/requests/portrait.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/requests/portrait.json",
+      "sha256": "f322c0f809eaebdc260b8a9af82f6ec7b90a544d97567dc0c904d7ea9b025c7f"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/requests/poster.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/requests/poster.json",
+      "sha256": "2724b50b8dffdee6c4354691429df2696e9a5f9f1daca2948c2860cec7ed924a"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/requests/product.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/requests/product.json",
+      "sha256": "194a6864973a8187c228cdfba4d794fcf77a19a34dfcbb68a4f4d7cadc883411"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/requests/series-1.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/requests/series-1.json",
+      "sha256": "70c675e0fb479be23f562d0ea2b7afaaedda6509f27617e94082e8bbc6f7df6d"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/requests/series-2.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/requests/series-2.json",
+      "sha256": "12dc9c33355a993106afc3b0ed5510917f7e76e6e156f9c6302642de717a66b3"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/requests/series-3.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/requests/series-3.json",
+      "sha256": "355566fbb99ce6d4c700b70af135cb3a767ece82f2a8fb3d13773c9aecf28927"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/requests/space.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/requests/space.json",
+      "sha256": "bd201c13e81e2c9107c38be8b8b5840df5846c4f2f49032816788ca0d6808e92"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/07-迁移测试/迁移测试记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/07-迁移测试/迁移测试记录.md",
+      "sha256": "dbe0123bddb34ae251773c79160f70b35a641f1712d43c3066437388654523a8"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/08-验收与测试记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/08-验收与测试记录.md",
+      "sha256": "fc814ff6211d44afa6e4229a79b2f7b93c32ba8c6be8eeaaef312d1f77577d79"
+    },
+    {
+      "original_path": "06-通用视觉风格克隆系统/09-作业理解与要求对照.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/06-通用视觉风格克隆系统/09-作业理解与要求对照.md",
+      "sha256": "e4f7c8da70b7b3a7cc66bf2b4b5833843b8302f9389884b37e3fcb96ffb84e54"
+    },
+    {
+      "original_path": "README.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/README.md",
+      "sha256": "ef467e994b8f4c6a68c18f51beaa3bc60c75ee56b175294d3c7ce18a4f5adedc"
+    },
+    {
+      "original_path": "package.json",
+      "archive_path": "90-历史版本/2026-12-09-修订前/package.json",
+      "sha256": "8d7fa013cd0cfb2fbe48817a1908829f21fcb24d57cabaaa7c6390b32c2cd4ef"
+    },
+    {
+      "original_path": "tools/check-review.mjs",
+      "archive_path": "90-历史版本/2026-12-09-修订前/tools/check-review.mjs",
+      "sha256": "6cf6c21e69d4891238976e63a8c41f0686752e2aa6718cc871e02342b7a08d53"
+    },
+    {
+      "original_path": "任务理解与版本差异.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/任务理解与版本差异.md",
+      "sha256": "1ae3cdb770a36388658104c66f56c4c2468ebca9fb01acaee5b3d0f235d65f02"
+    },
+    {
+      "original_path": "作业要求对照.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/作业要求对照.md",
+      "sha256": "b2eb497c8933177d740a2ddcd299829ecaa0781067ff2b24badbf7e33e0bdc0b"
+    },
+    {
+      "original_path": "更新日志.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/更新日志.md",
+      "sha256": "c07eb22b7a8a8750233ff5e812f9412da2ec46665ae6704888d7a844104c06af"
+    },
+    {
+      "original_path": "验证记录.md",
+      "archive_path": "90-历史版本/2026-12-09-修订前/验证记录.md",
+      "sha256": "cba4067dd61bf4fd40e9b6c82fc5c5276b112eec41495676e1e8a9346fe32aa3"
+    }
+  ]
+}

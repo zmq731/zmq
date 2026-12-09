@@ -1,0 +1,14 @@
+{
+  "subject": "骑行通勤者",
+  "category": "portrait",
+  "state": "推车站立，侧身回望",
+  "background": "简化的街道线条",
+  "focus": "姿态与手部",
+  "aspect_ratio": "2:3",
+  "english": {
+    "subject": "A bicycle commuter",
+    "state": "Standing beside the bicycle and looking back",
+    "background": "Simplified street linework",
+    "focus": "Gesture and hands"
+  }
+}

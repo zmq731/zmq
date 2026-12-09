@@ -1,0 +1,1043 @@
+{
+  "version": "2026-12-09-v2",
+  "reference_commit": "013bf1dfa7b057f674afe559116db695df2c7d24",
+  "infographics": [
+    {
+      "id": "01-CASE-0001",
+      "tag": "01",
+      "title": "塑料生命周期",
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0001-塑料生命周期",
+      "primary_logic": "编年型",
+      "kind": "既有公开案例升级",
+      "rows": 3,
+      "image": "https://www.oecd.org/adobe/dynamicmedia/deliver/dm-aid--eb2c0ecb-8937-47d6-a535-0ecaeaab01ce/image2.jpg?preferwebp=true&quality=80"
+    },
+    {
+      "id": "01-CASE-0002",
+      "tag": "01",
+      "title": "Minard行军图",
+      "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0002-Minard行军图",
+      "primary_logic": "地理图型",
+      "kind": "既有公开案例升级",
+      "rows": 4,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Minard.png"
+    },
+    {
+      "id": "02-CASE-0001",
+      "tag": "02",
+      "title": "AZ回收指南",
+      "path": "02-信息图形类型案例/02-文本列表型-Informational-List/案例/CASE-0001-AZ回收指南",
+      "primary_logic": "字母表型",
+      "kind": "既有公开案例升级",
+      "rows": 5,
+      "image": "https://cdn-eastherts.onwebcurl.com/s3fs-public/documents/A_to_Z_recycling_lores_2.pdf"
+    },
+    {
+      "id": "02-CASE-0002",
+      "tag": "02",
+      "title": "图书借阅规则速查",
+      "path": "02-信息图形类型案例/02-文本列表型-Informational-List/案例/CASE-0002-图书借阅规则速查",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 6,
+      "image": "图书借阅规则速查.svg"
+    },
+    {
+      "id": "03-CASE-0001",
+      "tag": "03",
+      "title": "地质年代表",
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0001-地质年代表",
+      "primary_logic": "编年型",
+      "kind": "既有公开案例升级",
+      "rows": 3,
+      "image": "https://www.bgs.ac.uk/wp-content/uploads/2020/08/timechart.jpg"
+    },
+    {
+      "id": "03-CASE-0002",
+      "tag": "03",
+      "title": "展览筹备时间轴",
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0002-展览筹备时间轴",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 6,
+      "image": "展览筹备时间轴.svg"
+    },
+    {
+      "id": "04-CASE-0001",
+      "tag": "04",
+      "title": "扫码借书操作示意",
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0001-扫码借书操作示意",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "扫码借书操作示意.svg"
+    },
+    {
+      "id": "04-CASE-0002",
+      "tag": "04",
+      "title": "纸卡标签制作示意",
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0002-纸卡标签制作示意",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "纸卡标签制作示意.svg"
+    },
+    {
+      "id": "05-CASE-0001",
+      "tag": "05",
+      "title": "图书采购审批流程",
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-0001-图书采购审批流程",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "图书采购审批流程.svg"
+    },
+    {
+      "id": "05-CASE-0002",
+      "tag": "05",
+      "title": "展览内容审核反馈",
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-0002-展览内容审核反馈",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "展览内容审核反馈.svg"
+    },
+    {
+      "id": "06-CASE-0001",
+      "tag": "06",
+      "title": "两种通勤方案比较",
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0001-两种通勤方案比较",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "两种通勤方案比较.svg"
+    },
+    {
+      "id": "06-CASE-0002",
+      "tag": "06",
+      "title": "两种阅读设备比较",
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0002-两种阅读设备比较",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "两种阅读设备比较.svg"
+    },
+    {
+      "id": "07-CASE-0001",
+      "tag": "07",
+      "title": "校园阅读空间导览",
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-校园阅读空间导览",
+      "primary_logic": "地理图型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "校园阅读空间导览.svg"
+    },
+    {
+      "id": "07-CASE-0002",
+      "tag": "07",
+      "title": "滨水步道设施导览",
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-0002-滨水步道设施导览",
+      "primary_logic": "地理图型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "滨水步道设施导览.svg"
+    },
+    {
+      "id": "08-CASE-0001",
+      "tag": "08",
+      "title": "蓝色弹珠摄影资料再编排",
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0001-蓝色弹珠摄影资料再编排",
+      "primary_logic": "编目型",
+      "kind": "公开摄影资料的原创教学再编排",
+      "rows": 1,
+      "image": "蓝色弹珠摄影资料再编排.svg"
+    },
+    {
+      "id": "08-CASE-0002",
+      "tag": "08",
+      "title": "月面足迹摄影资料再编排",
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0002-月面足迹摄影资料再编排",
+      "primary_logic": "编目型",
+      "kind": "公开摄影资料的原创教学再编排",
+      "rows": 1,
+      "image": "月面足迹摄影资料再编排.svg"
+    },
+    {
+      "id": "09-CASE-0001",
+      "tag": "09",
+      "title": "图书馆服务组织树",
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-0001-图书馆服务组织树",
+      "primary_logic": "层级型",
+      "kind": "原创教学案例",
+      "rows": 7,
+      "image": "图书馆服务组织树.svg"
+    },
+    {
+      "id": "09-CASE-0002",
+      "tag": "09",
+      "title": "展品信息分类树",
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-0002-展品信息分类树",
+      "primary_logic": "层级型",
+      "kind": "原创教学案例",
+      "rows": 7,
+      "image": "展品信息分类树.svg"
+    },
+    {
+      "id": "10-CASE-0001",
+      "tag": "10",
+      "title": "五日借阅量条形图",
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-0001-五日借阅量条形图",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 5,
+      "image": "五日借阅量条形图.svg"
+    },
+    {
+      "id": "10-CASE-0002",
+      "tag": "10",
+      "title": "四个阅读点座位点图",
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-0002-四个阅读点座位点图",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "四个阅读点座位点图.svg"
+    },
+    {
+      "id": "11-CASE-0001",
+      "tag": "11",
+      "title": "阅读时间文字重复编码",
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-0001-阅读时间文字重复编码",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 3,
+      "image": "阅读时间文字重复编码.svg"
+    },
+    {
+      "id": "11-CASE-0002",
+      "tag": "11",
+      "title": "活动参与文字阵列",
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-0002-活动参与文字阵列",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 3,
+      "image": "活动参与文字阵列.svg"
+    },
+    {
+      "id": "12-CASE-0001",
+      "tag": "12",
+      "title": "机械铅笔部件解剖",
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0001-机械铅笔部件解剖",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "机械铅笔部件解剖.svg"
+    },
+    {
+      "id": "12-CASE-0002",
+      "tag": "12",
+      "title": "台灯部件解剖",
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0002-台灯部件解剖",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "台灯部件解剖.svg"
+    },
+    {
+      "id": "13-CASE-0001",
+      "tag": "13",
+      "title": "信息设计方向虚构履历",
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0001-信息设计方向虚构履历",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "信息设计方向虚构履历.svg"
+    },
+    {
+      "id": "13-CASE-0002",
+      "tag": "13",
+      "title": "文化项目方向虚构履历",
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0002-文化项目方向虚构履历",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "文化项目方向虚构履历.svg"
+    },
+    {
+      "id": "14-CASE-0001",
+      "tag": "14",
+      "title": "社区图书角手绘盘点",
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-0001-社区图书角手绘盘点",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "社区图书角手绘盘点.svg"
+    },
+    {
+      "id": "14-CASE-0002",
+      "tag": "14",
+      "title": "展览动线手绘草图",
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-0002-展览动线手绘草图",
+      "primary_logic": "地理图型",
+      "kind": "原创教学案例",
+      "rows": 4,
+      "image": "展览动线手绘草图.svg"
+    },
+    {
+      "id": "15-CASE-0001",
+      "tag": "15",
+      "title": "三类活动季度排程",
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0001-三类活动季度排程",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 6,
+      "image": "三类活动季度排程.svg"
+    },
+    {
+      "id": "15-CASE-0002",
+      "tag": "15",
+      "title": "修复批次时间目录",
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0002-修复批次时间目录",
+      "primary_logic": "编年型",
+      "kind": "原创教学案例",
+      "rows": 6,
+      "image": "修复批次时间目录.svg"
+    },
+    {
+      "id": "16-CASE-0001",
+      "tag": "16",
+      "title": "立体展架轴测示意",
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-0001-立体展架轴测示意",
+      "primary_logic": "层级型",
+      "kind": "原创教学案例",
+      "rows": 3,
+      "image": "立体展架轴测示意.svg"
+    },
+    {
+      "id": "16-CASE-0002",
+      "tag": "16",
+      "title": "图书馆分区轴测导览",
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-0002-图书馆分区轴测导览",
+      "primary_logic": "地理图型",
+      "kind": "原创教学案例",
+      "rows": 3,
+      "image": "图书馆分区轴测导览.svg"
+    },
+    {
+      "id": "17-CASE-0001",
+      "tag": "17",
+      "title": "阅读反馈词频云",
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0001-阅读反馈词频云",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 6,
+      "image": "阅读反馈词频云.svg"
+    },
+    {
+      "id": "17-CASE-0002",
+      "tag": "17",
+      "title": "展览留言词频云",
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0002-展览留言词频云",
+      "primary_logic": "编目型",
+      "kind": "原创教学案例",
+      "rows": 6,
+      "image": "展览留言词频云.svg"
+    }
+  ],
+  "isotype": [
+    {
+      "id": "ISO-CASE-0001",
+      "title": "ISOTYPE婚姻统计",
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0001-ISOTYPE婚姻统计",
+      "kind": "历史原作",
+      "primary_logic": "编年型"
+    },
+    {
+      "id": "ISO-CASE-0002",
+      "title": "阅读点借阅人次图符比较",
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0002-阅读点借阅人次图符比较",
+      "kind": "当代方法级教学应用",
+      "primary_logic": "编目型"
+    },
+    {
+      "id": "ISO-CASE-0003",
+      "title": "三期馆藏增量图符",
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0003-三期馆藏增量图符",
+      "kind": "当代方法级教学应用",
+      "primary_logic": "编年型"
+    },
+    {
+      "id": "ISO-CASE-0004",
+      "title": "三种出行方式单位重复",
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0004-三种出行方式单位重复",
+      "kind": "当代方法级教学应用",
+      "primary_logic": "编目型"
+    },
+    {
+      "id": "ISO-CASE-0005",
+      "title": "展览物料分批入库图符",
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0005-展览物料分批入库图符",
+      "kind": "当代方法级教学应用",
+      "primary_logic": "编年型"
+    }
+  ],
+  "gestalt": [
+    {
+      "id": "GES-CASE-0001",
+      "rule": "G01",
+      "title": "接近律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0001-接近律-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0002",
+      "rule": "G01",
+      "title": "接近律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0002-接近律-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0003",
+      "rule": "G02",
+      "title": "相似律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0003-相似律-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0004",
+      "rule": "G02",
+      "title": "相似律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0004-相似律-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0005",
+      "rule": "G03",
+      "title": "良好连续律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0005-良好连续律-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0006",
+      "rule": "G03",
+      "title": "良好连续律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0006-良好连续律-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0007",
+      "rule": "G04",
+      "title": "共同命运律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0007-共同命运律-基本对照",
+      "dynamic": true,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0008",
+      "rule": "G04",
+      "title": "共同命运律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0008-共同命运律-应用边界",
+      "dynamic": true,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0009",
+      "rule": "G05",
+      "title": "共同区域律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0009-共同区域律-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0010",
+      "rule": "G05",
+      "title": "共同区域律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0010-共同区域律-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0011",
+      "rule": "G06",
+      "title": "连接律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0011-连接律-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0012",
+      "rule": "G06",
+      "title": "连接律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0012-连接律-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0013",
+      "rule": "G07",
+      "title": "同步律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0013-同步律-基本对照",
+      "dynamic": true,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0014",
+      "rule": "G07",
+      "title": "同步律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0014-同步律-应用边界",
+      "dynamic": true,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0015",
+      "rule": "G08",
+      "title": "闭合律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0015-闭合律-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0016",
+      "rule": "G08",
+      "title": "闭合律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0016-闭合律-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0017",
+      "rule": "G09",
+      "title": "对称律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0017-对称律-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0018",
+      "rule": "G09",
+      "title": "对称律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0018-对称律-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0019",
+      "rule": "G10",
+      "title": "平行律-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0019-平行律-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0020",
+      "rule": "G10",
+      "title": "平行律-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0020-平行律-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0021",
+      "rule": "G11",
+      "title": "图底关系-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0021-图底关系-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0022",
+      "rule": "G11",
+      "title": "图底关系-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0022-图底关系-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0023",
+      "rule": "G12",
+      "title": "良好形态原则-基本对照",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0023-良好形态原则-基本对照",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    },
+    {
+      "id": "GES-CASE-0024",
+      "rule": "G12",
+      "title": "良好形态原则-应用边界",
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0024-良好形态原则-应用边界",
+      "dynamic": false,
+      "kind": "原创知觉教学案例"
+    }
+  ],
+  "assets": [
+    {
+      "path": "02-信息图形类型案例/02-文本列表型-Informational-List/案例/CASE-0002-图书借阅规则速查/图书借阅规则速查.svg",
+      "png": "02-信息图形类型案例/02-文本列表型-Informational-List/案例/CASE-0002-图书借阅规则速查/图书借阅规则速查.png",
+      "category": "infographic",
+      "source_sha256": "29e42255df3d0fcc4cebbc1a5b67741797702d1316ff9837d6876d6f20042e25",
+      "png_sha256": "fad4fef027f5284b173fe930f5328c563d050a3a218709ce635a248390ec738d",
+      "png_source_sha256": "29e42255df3d0fcc4cebbc1a5b67741797702d1316ff9837d6876d6f20042e25"
+    },
+    {
+      "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0002-展览筹备时间轴/展览筹备时间轴.svg",
+      "png": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0002-展览筹备时间轴/展览筹备时间轴.png",
+      "category": "infographic",
+      "source_sha256": "4830797e1c47dec3d6231eb2702b216d923b539d5fc16b4f486cc96e7df88dbb",
+      "png_sha256": "c94b72d641b42a3aea9d1752a2ab2ca4d35afcdbde39748b4cba9426a65720f2",
+      "png_source_sha256": "4830797e1c47dec3d6231eb2702b216d923b539d5fc16b4f486cc96e7df88dbb"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0001-扫码借书操作示意/扫码借书操作示意.svg",
+      "png": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0001-扫码借书操作示意/扫码借书操作示意.png",
+      "category": "infographic",
+      "source_sha256": "2f4da74fb6c8d245d8f99d3efaaca5acb17a77808910bb57ec9d74edaa5702e3",
+      "png_sha256": "8e2c0ef7db9f04c54854a4c25f9d212fb62450468d933f4838d263d7aab42699",
+      "png_source_sha256": "2f4da74fb6c8d245d8f99d3efaaca5acb17a77808910bb57ec9d74edaa5702e3"
+    },
+    {
+      "path": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0002-纸卡标签制作示意/纸卡标签制作示意.svg",
+      "png": "02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0002-纸卡标签制作示意/纸卡标签制作示意.png",
+      "category": "infographic",
+      "source_sha256": "adbef8fc0744d16b70a456000284268f77f324eab3d6f7016a92ff024b318880",
+      "png_sha256": "1221c0b7c10af0aaa8bf15dd93c4b28d64780c27b7ec226a2f2c368beae16ce3",
+      "png_source_sha256": "adbef8fc0744d16b70a456000284268f77f324eab3d6f7016a92ff024b318880"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-0001-图书采购审批流程/图书采购审批流程.svg",
+      "png": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-0001-图书采购审批流程/图书采购审批流程.png",
+      "category": "infographic",
+      "source_sha256": "10a40ccc83b480174d7eff028f609786b4ff9bdc5b791d0e299cd044c241b385",
+      "png_sha256": "ac0ed679dbbb0313bcbe01e81bf6fd7c899e953f30907bd3473218c96aba9bfc",
+      "png_source_sha256": "10a40ccc83b480174d7eff028f609786b4ff9bdc5b791d0e299cd044c241b385"
+    },
+    {
+      "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-0002-展览内容审核反馈/展览内容审核反馈.svg",
+      "png": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-0002-展览内容审核反馈/展览内容审核反馈.png",
+      "category": "infographic",
+      "source_sha256": "21e223ddbd99cdf59766c04852489acea9a12debe0028915b6ac4d309810cdb1",
+      "png_sha256": "cff77ca2d594ae6d9d6f2cea79934806e28b27c92b3caf7ad7ca90df5f00ad20",
+      "png_source_sha256": "21e223ddbd99cdf59766c04852489acea9a12debe0028915b6ac4d309810cdb1"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0001-两种通勤方案比较/两种通勤方案比较.svg",
+      "png": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0001-两种通勤方案比较/两种通勤方案比较.png",
+      "category": "infographic",
+      "source_sha256": "df021bec9998c6a8eacc593019d09583fb02e8729ddc01b8ea8a1fb2e4e13143",
+      "png_sha256": "71033e2adf5f2ccd83de2ac8504cd4720069c5854a26ee76e8a9e7b329429bf2",
+      "png_source_sha256": "df021bec9998c6a8eacc593019d09583fb02e8729ddc01b8ea8a1fb2e4e13143"
+    },
+    {
+      "path": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0002-两种阅读设备比较/两种阅读设备比较.svg",
+      "png": "02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0002-两种阅读设备比较/两种阅读设备比较.png",
+      "category": "infographic",
+      "source_sha256": "4c8155eea02848083d49f86088a194988a00fc5c4675e37ff842bb17f93c74f8",
+      "png_sha256": "f5d695ef0c3c89e1f6d5dda045ddb28cc030a977f01dcbc09164bd10d6bab0e9",
+      "png_source_sha256": "4c8155eea02848083d49f86088a194988a00fc5c4675e37ff842bb17f93c74f8"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-校园阅读空间导览/校园阅读空间导览.svg",
+      "png": "02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-校园阅读空间导览/校园阅读空间导览.png",
+      "category": "infographic",
+      "source_sha256": "eae10377a26d8738052c2075dc7d03676500cdec9680cdbc1d2a6f02680eae28",
+      "png_sha256": "3dfc7d2f2be62bc5191ca985b8f9854713b51c53c5c0db87041caa2438e52c85",
+      "png_source_sha256": "eae10377a26d8738052c2075dc7d03676500cdec9680cdbc1d2a6f02680eae28"
+    },
+    {
+      "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-0002-滨水步道设施导览/滨水步道设施导览.svg",
+      "png": "02-信息图形类型案例/07-地标型-Location/案例/CASE-0002-滨水步道设施导览/滨水步道设施导览.png",
+      "category": "infographic",
+      "source_sha256": "90a6ea83ff04e473d38d858e3fd14925fcfb3058466cb343cd2d7b9d72c89447",
+      "png_sha256": "54d4a96b89bee3cfea26e69cf09c166cb3f2ac6e700ac6e9a7bb5243777eb613",
+      "png_source_sha256": "90a6ea83ff04e473d38d858e3fd14925fcfb3058466cb343cd2d7b9d72c89447"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0001-蓝色弹珠摄影资料再编排/蓝色弹珠摄影资料再编排.svg",
+      "png": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0001-蓝色弹珠摄影资料再编排/蓝色弹珠摄影资料再编排.png",
+      "category": "infographic",
+      "source_sha256": "0b5f398ea04151d2dc355206aa2da583627f06e7931c320d1c8cc2c55ee64835",
+      "png_sha256": "301b5484bc2fbf40e50906e9f24a067e47b5ceed815af7bc39902feb1f9526e5",
+      "png_source_sha256": "0b5f398ea04151d2dc355206aa2da583627f06e7931c320d1c8cc2c55ee64835"
+    },
+    {
+      "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0002-月面足迹摄影资料再编排/月面足迹摄影资料再编排.svg",
+      "png": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0002-月面足迹摄影资料再编排/月面足迹摄影资料再编排.png",
+      "category": "infographic",
+      "source_sha256": "e236a069cc33cec8613da9448de8df731e3c39b336deb70c4b2e1f0ede6d2c57",
+      "png_sha256": "748bbd0a614336e46e6e549287d41732d3e06332b708835125b6bb2cb2c346ac",
+      "png_source_sha256": "e236a069cc33cec8613da9448de8df731e3c39b336deb70c4b2e1f0ede6d2c57"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-0001-图书馆服务组织树/图书馆服务组织树.svg",
+      "png": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-0001-图书馆服务组织树/图书馆服务组织树.png",
+      "category": "infographic",
+      "source_sha256": "04cfa42517bd84645386a1bc025962158a7a9b4bc1a2c102901a813d56dc1fcc",
+      "png_sha256": "fba51fe864790f1dc914419e41dfafd0d181a41884cd006dcd4ea7a84d2dd754",
+      "png_source_sha256": "04cfa42517bd84645386a1bc025962158a7a9b4bc1a2c102901a813d56dc1fcc"
+    },
+    {
+      "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-0002-展品信息分类树/展品信息分类树.svg",
+      "png": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/CASE-0002-展品信息分类树/展品信息分类树.png",
+      "category": "infographic",
+      "source_sha256": "69bf89db3ff1775c374827d7bd74c4e43fc894c0161fa89027d945b886ef7f23",
+      "png_sha256": "3a9610646bef8af863372f336f3ad2712ff0b594277428f98090c86841761b5c",
+      "png_source_sha256": "69bf89db3ff1775c374827d7bd74c4e43fc894c0161fa89027d945b886ef7f23"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-0001-五日借阅量条形图/五日借阅量条形图.svg",
+      "png": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-0001-五日借阅量条形图/五日借阅量条形图.png",
+      "category": "infographic",
+      "source_sha256": "d1f8796cb0decc3e5450e57e4add85b80730e2c96f741da45456af846a6710bb",
+      "png_sha256": "55059f57dc7558a744a961e190d20980131b1f8510c81c4cdb19133c674009a5",
+      "png_source_sha256": "d1f8796cb0decc3e5450e57e4add85b80730e2c96f741da45456af846a6710bb"
+    },
+    {
+      "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-0002-四个阅读点座位点图/四个阅读点座位点图.svg",
+      "png": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/CASE-0002-四个阅读点座位点图/四个阅读点座位点图.png",
+      "category": "infographic",
+      "source_sha256": "020b1ec8c4954e9baea0694ca0abab24dbf7052902643566554d49ed2d0a2a01",
+      "png_sha256": "91c506e23da24f541328b5dce1da6a760e554d39ff9a9e86badcdc65397ce5f5",
+      "png_source_sha256": "020b1ec8c4954e9baea0694ca0abab24dbf7052902643566554d49ed2d0a2a01"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-0001-阅读时间文字重复编码/阅读时间文字重复编码.svg",
+      "png": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-0001-阅读时间文字重复编码/阅读时间文字重复编码.png",
+      "category": "infographic",
+      "source_sha256": "887167679cd5e6b335e559503b83153a930382e7e130335cc70062984bf46f0b",
+      "png_sha256": "ec6428b2ee89343b3315e26fb38e3b3bead5582422ff0606985ffed864599373",
+      "png_source_sha256": "887167679cd5e6b335e559503b83153a930382e7e130335cc70062984bf46f0b"
+    },
+    {
+      "path": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-0002-活动参与文字阵列/活动参与文字阵列.svg",
+      "png": "02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-0002-活动参与文字阵列/活动参与文字阵列.png",
+      "category": "infographic",
+      "source_sha256": "e7b7f2313f354ecbd31c732fce2a0a8748e4c7d80a8e04001b2cbb5392045024",
+      "png_sha256": "b63ce3f708570c24fa90f21c509e3704fd67a49bd34730d837ede8a29272aaff",
+      "png_source_sha256": "e7b7f2313f354ecbd31c732fce2a0a8748e4c7d80a8e04001b2cbb5392045024"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0001-机械铅笔部件解剖/机械铅笔部件解剖.svg",
+      "png": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0001-机械铅笔部件解剖/机械铅笔部件解剖.png",
+      "category": "infographic",
+      "source_sha256": "f1128282da9b71eb49e3a86705f2aa8b862a3214de360dda6b776cb9e1227c8a",
+      "png_sha256": "ed39e8b5199095093024a82b1c4f7fcadd3e643c29a86a4713a58ea3a8c1fd39",
+      "png_source_sha256": "f1128282da9b71eb49e3a86705f2aa8b862a3214de360dda6b776cb9e1227c8a"
+    },
+    {
+      "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0002-台灯部件解剖/台灯部件解剖.svg",
+      "png": "02-信息图形类型案例/12-解剖型-Anatomical/案例/CASE-0002-台灯部件解剖/台灯部件解剖.png",
+      "category": "infographic",
+      "source_sha256": "e03bd6778a20b85afa5345339a00b674489e58605ac72cec9e2e1725046cc3e0",
+      "png_sha256": "dbe5fa9a0e9e9d50f138a9867e1a2af219c8e809cb7a18e8743ad3cc33ce5e4c",
+      "png_source_sha256": "e03bd6778a20b85afa5345339a00b674489e58605ac72cec9e2e1725046cc3e0"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0001-信息设计方向虚构履历/信息设计方向虚构履历.svg",
+      "png": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0001-信息设计方向虚构履历/信息设计方向虚构履历.png",
+      "category": "infographic",
+      "source_sha256": "382d76c940224704d19ac0e734eb6e91387817c324c38b8e66dc3797e905b936",
+      "png_sha256": "941f2d685b0b720d8370ac668239be281c58ff63b0c4b46fed7c06e148e79396",
+      "png_source_sha256": "382d76c940224704d19ac0e734eb6e91387817c324c38b8e66dc3797e905b936"
+    },
+    {
+      "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0002-文化项目方向虚构履历/文化项目方向虚构履历.svg",
+      "png": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/CASE-0002-文化项目方向虚构履历/文化项目方向虚构履历.png",
+      "category": "infographic",
+      "source_sha256": "1a401c56dbd631501b7bf5adc20523eb600441913309fa24266066f5fa05f486",
+      "png_sha256": "ebe8868e37faf9b82081c96ac0582490259b42ea35b786e74da94b4bee80ff01",
+      "png_source_sha256": "1a401c56dbd631501b7bf5adc20523eb600441913309fa24266066f5fa05f486"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-0001-社区图书角手绘盘点/社区图书角手绘盘点.svg",
+      "png": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-0001-社区图书角手绘盘点/社区图书角手绘盘点.png",
+      "category": "infographic",
+      "source_sha256": "4f391532e1338a732b13c720c68dce05baa190379e718e6ad4d738970a68e54a",
+      "png_sha256": "6d8efdbb9607d5122b3ca3fb65c76ce0d409fed24804298cb4dad4112211787f",
+      "png_source_sha256": "4f391532e1338a732b13c720c68dce05baa190379e718e6ad4d738970a68e54a"
+    },
+    {
+      "path": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-0002-展览动线手绘草图/展览动线手绘草图.svg",
+      "png": "02-信息图形类型案例/14-手稿型-Hand-drawn/案例/CASE-0002-展览动线手绘草图/展览动线手绘草图.png",
+      "category": "infographic",
+      "source_sha256": "cfb79b2e9811e147d7c683d49052000807adb98b87861ccaa53940500bdf5957",
+      "png_sha256": "9ae6bc2c6f8f0899aac9f3c07f2b422a3741659653293f620d9aa01210261ce2",
+      "png_source_sha256": "cfb79b2e9811e147d7c683d49052000807adb98b87861ccaa53940500bdf5957"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0001-三类活动季度排程/三类活动季度排程.svg",
+      "png": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0001-三类活动季度排程/三类活动季度排程.png",
+      "category": "infographic",
+      "source_sha256": "a5e934035eec18ccf345ecb0bc9ccf821b2dd33a7463b85dd5996cc32673b591",
+      "png_sha256": "8283d9c84d06f7261add7f880e1b08be26af6014c2d9bc3c3bad24da28e7a9dc",
+      "png_source_sha256": "a5e934035eec18ccf345ecb0bc9ccf821b2dd33a7463b85dd5996cc32673b591"
+    },
+    {
+      "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0002-修复批次时间目录/修复批次时间目录.svg",
+      "png": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0002-修复批次时间目录/修复批次时间目录.png",
+      "category": "infographic",
+      "source_sha256": "08cf6d17bb7e7bf19803a11feb9b8184565d9f4f77743f743c8c573020657bd6",
+      "png_sha256": "5abe78c9153e5de76cacbfcdf0223f9d166d0a06fbaa4d871662263187d04b89",
+      "png_source_sha256": "08cf6d17bb7e7bf19803a11feb9b8184565d9f4f77743f743c8c573020657bd6"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-0001-立体展架轴测示意/立体展架轴测示意.svg",
+      "png": "02-信息图形类型案例/16-三维型-3D/案例/CASE-0001-立体展架轴测示意/立体展架轴测示意.png",
+      "category": "infographic",
+      "source_sha256": "2b05412892b996bfaf8cefa75e40de7acc14d3b386d5e993c367f31cbdac8b97",
+      "png_sha256": "014a09790a679026029d476e7de45b6f4baa014d866183abd3899e89931767ee",
+      "png_source_sha256": "2b05412892b996bfaf8cefa75e40de7acc14d3b386d5e993c367f31cbdac8b97"
+    },
+    {
+      "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-0002-图书馆分区轴测导览/图书馆分区轴测导览.svg",
+      "png": "02-信息图形类型案例/16-三维型-3D/案例/CASE-0002-图书馆分区轴测导览/图书馆分区轴测导览.png",
+      "category": "infographic",
+      "source_sha256": "797658b48404d50cd45b69e13c6e930764bb566e1ca4c37f08da2980c8c4c34d",
+      "png_sha256": "472600f2bb3bb9cfecfa5a8b73a4c8074a5f79f1c0c667805382d0ba04376d67",
+      "png_source_sha256": "797658b48404d50cd45b69e13c6e930764bb566e1ca4c37f08da2980c8c4c34d"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0001-阅读反馈词频云/阅读反馈词频云.svg",
+      "png": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0001-阅读反馈词频云/阅读反馈词频云.png",
+      "category": "infographic",
+      "source_sha256": "01be001f8ee41cd7d3edebb1b8dd23dbaf03878a7cff043e58377cc3f93691ab",
+      "png_sha256": "01bc30bc2820880af618831cc4fd2f9d054ccbdb9022ade47302b4215dab363b",
+      "png_source_sha256": "01be001f8ee41cd7d3edebb1b8dd23dbaf03878a7cff043e58377cc3f93691ab"
+    },
+    {
+      "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0002-展览留言词频云/展览留言词频云.svg",
+      "png": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0002-展览留言词频云/展览留言词频云.png",
+      "category": "infographic",
+      "source_sha256": "03a1cc1fde95c7e5bcf339ad2ca05aa02f1db09035c8a1e58f5071d83598d653",
+      "png_sha256": "4b37b269a52341be8dd850ba11e28a7c9c008ca3c151129bfccd82e4c4f27529",
+      "png_source_sha256": "03a1cc1fde95c7e5bcf339ad2ca05aa02f1db09035c8a1e58f5071d83598d653"
+    },
+    {
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0002-阅读点借阅人次图符比较/阅读点借阅人次图符比较.svg",
+      "png": "03-ISOTYPE信息图/03-案例库/CASE-0002-阅读点借阅人次图符比较/阅读点借阅人次图符比较.png",
+      "category": "isotype",
+      "source_sha256": "3168704c9b165ed0204b64f0b0e859377cafc3c01adb44baddf062fcfba1790c",
+      "png_sha256": "90de91038c21e4972c28affe178206ec8061711fe5c1456d1549b9f5b77e2b1d",
+      "png_source_sha256": "3168704c9b165ed0204b64f0b0e859377cafc3c01adb44baddf062fcfba1790c"
+    },
+    {
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0003-三期馆藏增量图符/三期馆藏增量图符.svg",
+      "png": "03-ISOTYPE信息图/03-案例库/CASE-0003-三期馆藏增量图符/三期馆藏增量图符.png",
+      "category": "isotype",
+      "source_sha256": "03b2b2566162f5fa9abc87e2aa0fcbfbd681ffed2041765d6f43136810a5ad7c",
+      "png_sha256": "04773fe5d0668e3d66236f4ff653df56174bfd8f0fd3359acc976e2d5e152626",
+      "png_source_sha256": "03b2b2566162f5fa9abc87e2aa0fcbfbd681ffed2041765d6f43136810a5ad7c"
+    },
+    {
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0004-三种出行方式单位重复/三种出行方式单位重复.svg",
+      "png": "03-ISOTYPE信息图/03-案例库/CASE-0004-三种出行方式单位重复/三种出行方式单位重复.png",
+      "category": "isotype",
+      "source_sha256": "ebfdc5e01baeb79f851bc676595a56f5727caafc16e2eb3a312df53f7728e2d1",
+      "png_sha256": "71ad7758f2a07c4c159306d25b8e24708a94bcd503b1a314b64b50c5b7b6267c",
+      "png_source_sha256": "ebfdc5e01baeb79f851bc676595a56f5727caafc16e2eb3a312df53f7728e2d1"
+    },
+    {
+      "path": "03-ISOTYPE信息图/03-案例库/CASE-0005-展览物料分批入库图符/展览物料分批入库图符.svg",
+      "png": "03-ISOTYPE信息图/03-案例库/CASE-0005-展览物料分批入库图符/展览物料分批入库图符.png",
+      "category": "isotype",
+      "source_sha256": "0c1090a72ddd622cd5ff222308dbef8d2fcdc3473879b9a04b0b1df72017aacc",
+      "png_sha256": "6d27a23b9d326cbb1d338123b997e054f66d28f6be4facf5ebc1ab19912c0328",
+      "png_source_sha256": "0c1090a72ddd622cd5ff222308dbef8d2fcdc3473879b9a04b0b1df72017aacc"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0001-接近律-基本对照/接近律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0001-接近律-基本对照/接近律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "5dbd1ddc77f7347d01b94f43da3eca56352b2d098b8b20797ccd0c3df8d17bad",
+      "png_sha256": "cdf65a8fb9c1f37348342e69513afa536fb3be8422e09f8a28e251c37d27360d",
+      "png_source_sha256": "5dbd1ddc77f7347d01b94f43da3eca56352b2d098b8b20797ccd0c3df8d17bad"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0002-接近律-应用边界/接近律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0002-接近律-应用边界/接近律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "3409436258503e4f760c6d811409e96a6fd60016b7a329c1e944ef9997fbc8ce",
+      "png_sha256": "2caf81003b2ba18859f79d1cbd954f703964eb5aeffac84475d87bfd3fad16bb",
+      "png_source_sha256": "3409436258503e4f760c6d811409e96a6fd60016b7a329c1e944ef9997fbc8ce"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0003-相似律-基本对照/相似律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0003-相似律-基本对照/相似律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "7813990a0f24f88d2cd05f3f85ef26190161cdd8a4378dc8b67c91a71c0dfb29",
+      "png_sha256": "dd1cf5219b98f4b55805ed4108a6fd1d5123a50eb41e13165845e3f5792fda25",
+      "png_source_sha256": "7813990a0f24f88d2cd05f3f85ef26190161cdd8a4378dc8b67c91a71c0dfb29"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0004-相似律-应用边界/相似律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0004-相似律-应用边界/相似律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "c21a1332f21656e5fe079535f20548c6caaf491999d992b0033ebf9ca8f970e0",
+      "png_sha256": "b71c8e123e84ae5d7d9fd50a462f35a4c28f02272a22893868f047f9751a14b4",
+      "png_source_sha256": "c21a1332f21656e5fe079535f20548c6caaf491999d992b0033ebf9ca8f970e0"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0005-良好连续律-基本对照/良好连续律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0005-良好连续律-基本对照/良好连续律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "5f5a00c5dc71d07743cf29da5da8a9f8c9d23deb1f381ae1e96cf833a10ddc20",
+      "png_sha256": "346426f9dabdeaa04ec38d4aaf0582dafa6379b21bd13bbcc872107e67a60ab0",
+      "png_source_sha256": "5f5a00c5dc71d07743cf29da5da8a9f8c9d23deb1f381ae1e96cf833a10ddc20"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0006-良好连续律-应用边界/良好连续律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0006-良好连续律-应用边界/良好连续律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "a2dcc0681f173bbb7f7ba7424f849b7f69fe53952d973f660d60459cdfcfa310",
+      "png_sha256": "9d6c8b5e891bc39dcd7722a195c80e9f225037466086f1a1907483a1ab999b4f",
+      "png_source_sha256": "a2dcc0681f173bbb7f7ba7424f849b7f69fe53952d973f660d60459cdfcfa310"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0007-共同命运律-基本对照/共同命运律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0007-共同命运律-基本对照/共同命运律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "607ebd847731252d752935e0037a5ccc59397c3f85348c2639cdeaa5dff74049",
+      "png_sha256": "4f4ea08cf48aa613b837277471c5feaa97d7081232c1d2f8ed01ea2ca295c8c1",
+      "png_source_sha256": "607ebd847731252d752935e0037a5ccc59397c3f85348c2639cdeaa5dff74049"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0008-共同命运律-应用边界/共同命运律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0008-共同命运律-应用边界/共同命运律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "c8dfbed4a358ae84f5fc29a3a03044a53c38b4b540749af91adb883b30e1c34e",
+      "png_sha256": "f4175a8b1d36c4a18b55c8077f4ee9487c01670b6dfc79f772fe3cffc02febdd",
+      "png_source_sha256": "c8dfbed4a358ae84f5fc29a3a03044a53c38b4b540749af91adb883b30e1c34e"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0009-共同区域律-基本对照/共同区域律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0009-共同区域律-基本对照/共同区域律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "13b6ac7b139fb5c8198231051b8669d013c9ff09618f4af28ae77fa7fbce80fd",
+      "png_sha256": "10118db4a37c96a5c200063d30b512130caa9f58107fde1b4b0181384e68e4cb",
+      "png_source_sha256": "13b6ac7b139fb5c8198231051b8669d013c9ff09618f4af28ae77fa7fbce80fd"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0010-共同区域律-应用边界/共同区域律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0010-共同区域律-应用边界/共同区域律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "accfa5676623e34fa616c637f882d315e147e6fc2af3b90bbc0bccb36757eada",
+      "png_sha256": "c4b69b077d9d681441f234c8639e0198c6eac2b867b80a59221ad710f0ceea7f",
+      "png_source_sha256": "accfa5676623e34fa616c637f882d315e147e6fc2af3b90bbc0bccb36757eada"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0011-连接律-基本对照/连接律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0011-连接律-基本对照/连接律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "840953666e504576248589e9ac21e557c096d2a52876b2044fb99c47d4279f30",
+      "png_sha256": "b4e9d3f1053e4235c41b24aa2d90cfab378385d84b21967dea66009bb2913c2e",
+      "png_source_sha256": "840953666e504576248589e9ac21e557c096d2a52876b2044fb99c47d4279f30"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0012-连接律-应用边界/连接律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0012-连接律-应用边界/连接律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "e402eb233a232a1c26c3831da61938e04355dcb704dbac73f16aa5a44f445eba",
+      "png_sha256": "5db1c3c727e13c6bbdf5dd29f3fc715756438ace14622533504fc9dbb83837e1",
+      "png_source_sha256": "e402eb233a232a1c26c3831da61938e04355dcb704dbac73f16aa5a44f445eba"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0013-同步律-基本对照/同步律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0013-同步律-基本对照/同步律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "c9a8df1b55a3a3f5f10cbd9d76f6ab385d59442cfaf57eba83ec9a21b8945db7",
+      "png_sha256": "b7e82dde701819da25a4133064eb08186709ded5ca96ee53e53b51d1fbcc1788",
+      "png_source_sha256": "c9a8df1b55a3a3f5f10cbd9d76f6ab385d59442cfaf57eba83ec9a21b8945db7"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0014-同步律-应用边界/同步律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0014-同步律-应用边界/同步律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "f0b4cedcf621e2b20b917e30964d1085019df50ca11de6f5f53b9ba11b097c6a",
+      "png_sha256": "2f32bb14ea3bd1436bfa6a9edc735de8f1206d70b3756eb5a6da52cc9b3145a9",
+      "png_source_sha256": "f0b4cedcf621e2b20b917e30964d1085019df50ca11de6f5f53b9ba11b097c6a"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0015-闭合律-基本对照/闭合律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0015-闭合律-基本对照/闭合律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "29a927f5fad71d72baeac64808ca68703515dc2044ae9b32f744a7d322ce381a",
+      "png_sha256": "3ee8defe24788596264f5f6d0bebb6c68c5bef2207db0b1ae2a481c971fa33cc",
+      "png_source_sha256": "29a927f5fad71d72baeac64808ca68703515dc2044ae9b32f744a7d322ce381a"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0016-闭合律-应用边界/闭合律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0016-闭合律-应用边界/闭合律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "7245511c0eb7b3726d8731e61caa5ee713c76afeb8c0c3bb25f817b4688874bb",
+      "png_sha256": "018bdbe6ad7c34ff8fd0d9cad78984868a8b7791e21373b303bfc82a811513c9",
+      "png_source_sha256": "7245511c0eb7b3726d8731e61caa5ee713c76afeb8c0c3bb25f817b4688874bb"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0017-对称律-基本对照/对称律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0017-对称律-基本对照/对称律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "7d46123875e6502fad113e5dc1ff41d7673bc77a1a49218833bb8441994fa678",
+      "png_sha256": "2458316aab27db70d486b03b295bf90c7ff63fee82eaf728e303697137a0134b",
+      "png_source_sha256": "7d46123875e6502fad113e5dc1ff41d7673bc77a1a49218833bb8441994fa678"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0018-对称律-应用边界/对称律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0018-对称律-应用边界/对称律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "a4b878d3f43d155208982982346cce0381c6354929f5a182e3b5d44b04e9e3f2",
+      "png_sha256": "765c772d13e4200439fa9ea91ec4e9e6ca8adc39331b860e668bd572a0f5021d",
+      "png_source_sha256": "a4b878d3f43d155208982982346cce0381c6354929f5a182e3b5d44b04e9e3f2"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0019-平行律-基本对照/平行律-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0019-平行律-基本对照/平行律-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "544bf91610d644cee52fdf91f877d6b5af3c720ea8fa379f324c310e18a9b659",
+      "png_sha256": "ab288526581ce269f3e6cb5d9ee3f5217481465c6f869993953d837bca5b14df",
+      "png_source_sha256": "544bf91610d644cee52fdf91f877d6b5af3c720ea8fa379f324c310e18a9b659"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0020-平行律-应用边界/平行律-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0020-平行律-应用边界/平行律-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "487f795d7bf660093d998a90774968cd942c5995b83c20018a6edfb3116baae1",
+      "png_sha256": "912c14adb6289fe6ad8dd1b2b833ff6e45fc2005bb9dcbba0813822e26d5ed65",
+      "png_source_sha256": "487f795d7bf660093d998a90774968cd942c5995b83c20018a6edfb3116baae1"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0021-图底关系-基本对照/图底关系-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0021-图底关系-基本对照/图底关系-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "a933f7aa76575e09ce8962c13e4820c92f290acd583c9b4159b646965c1aee5f",
+      "png_sha256": "298f8e141673109283157850141f4bc9aa1bb3cd57985be0fefe2b6c86cc3bde",
+      "png_source_sha256": "a933f7aa76575e09ce8962c13e4820c92f290acd583c9b4159b646965c1aee5f"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0022-图底关系-应用边界/图底关系-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0022-图底关系-应用边界/图底关系-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "070196e0391dec8df49154dc5ff7bc6786b2dfa33a06338d863900c2e2f4406e",
+      "png_sha256": "8614af05975891f27237735f3428ead6c7371d581632ed9702710914b077eb83",
+      "png_source_sha256": "070196e0391dec8df49154dc5ff7bc6786b2dfa33a06338d863900c2e2f4406e"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0023-良好形态原则-基本对照/良好形态原则-基本对照.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0023-良好形态原则-基本对照/良好形态原则-基本对照.png",
+      "category": "gestalt",
+      "source_sha256": "2c6de733422b1731dbd7d08d3c821a4a96552bf46062f655862712decec317f9",
+      "png_sha256": "d2e9a928bf15d4c85652706c452bc9238aa72e09b5548c177c56b5102cc75f7b",
+      "png_source_sha256": "2c6de733422b1731dbd7d08d3c821a4a96552bf46062f655862712decec317f9"
+    },
+    {
+      "path": "05-Gestalt视觉组织原则/02-案例库/CASE-0024-良好形态原则-应用边界/良好形态原则-应用边界.svg",
+      "png": "05-Gestalt视觉组织原则/02-案例库/CASE-0024-良好形态原则-应用边界/良好形态原则-应用边界.png",
+      "category": "gestalt",
+      "source_sha256": "e58c3926df3eb370be277ba8c76a68a46433900f75e995c1fbf1afaaf70763b1",
+      "png_sha256": "296af6d8c93b25878a2b30b6ebcc670d810c83d00a0ce9da445f19b5958b33fd",
+      "png_source_sha256": "e58c3926df3eb370be277ba8c76a68a46433900f75e995c1fbf1afaaf70763b1"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+"relation_id","source_id","target_id","relation"
+"E1","N1","N2","提交"
+"E2","N2","N3","通过"
+"E3","N2","N4","退回"
+"E4","N4","N1","重提"

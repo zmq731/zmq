@@ -1,0 +1,4 @@
+"record_id","category","raw_value","unit","symbol_unit","displayed_symbols","rounding_rule"
+"I1","批次一","12","物料件数","4","3","exact-half-clip"
+"I2","批次二","18","物料件数","4","4.5","exact-half-clip"
+"I3","批次三","8","物料件数","4","2","exact-half-clip"

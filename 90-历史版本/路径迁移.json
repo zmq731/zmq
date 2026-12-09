@@ -1,0 +1,46 @@
+[
+  {
+    "from": "05-XXX主题信息图形设计",
+    "to": "99-信息图形设计项目/历史八阶段框架"
+  },
+  {
+    "from": "04-Gestalt视觉组织原则",
+    "to": "05-Gestalt视觉组织原则"
+  },
+  {
+    "from": "03-方法与维护",
+    "to": "00-信息图形设计链路/历史方法与维护"
+  },
+  {
+    "from": "02-信息图形类型案例/02-文字型列表型-Informational-List",
+    "to": "02-信息图形类型案例/02-文本列表型-Informational-List"
+  },
+  {
+    "from": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z01-塑料生命周期",
+    "to": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0001-塑料生命周期"
+  },
+  {
+    "from": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-Z04-Minard行军图",
+    "to": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0002-Minard行军图"
+  },
+  {
+    "from": "02-信息图形类型案例/02-文本列表型-Informational-List/案例/CASE-Z03-AZ回收指南",
+    "to": "02-信息图形类型案例/02-文本列表型-Informational-List/案例/CASE-0001-AZ回收指南"
+  },
+  {
+    "from": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-Z02-地质年代表",
+    "to": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0001-地质年代表"
+  },
+  {
+    "from": "02-信息图形类型案例/18-ISOTYPE-基础图形设计方法/案例/CASE-Z05-ISOTYPE婚姻统计",
+    "to": "03-ISOTYPE信息图/03-案例库/CASE-0001-ISOTYPE婚姻统计"
+  },
+  {
+    "from": "02-信息图形类型案例/18-ISOTYPE-基础图形设计方法",
+    "to": "03-ISOTYPE信息图/历史方法标签"
+  },
+  {
+    "from": "05-Gestalt视觉组织原则/01-规则定义",
+    "to": "05-Gestalt视觉组织原则/历史规则定义"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "subject": "山间公共图书馆",
+  "category": "space",
+  "state": "入口朝向观察者",
+  "background": "抽象山体层次",
+  "focus": "入口与建筑主体",
+  "aspect_ratio": "16:9",
+  "english": {
+    "subject": "A public library in the mountains",
+    "state": "Entrance facing the viewer",
+    "background": "Abstract mountain layers",
+    "focus": "Entrance and main building mass"
+  }
+}

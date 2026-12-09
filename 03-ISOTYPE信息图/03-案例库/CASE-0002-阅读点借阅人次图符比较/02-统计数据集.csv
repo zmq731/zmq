@@ -1,0 +1,4 @@
+"record_id","category","raw_value","unit","symbol_unit","displayed_symbols","rounding_rule"
+"I1","阅读点A","30","借阅人次","10","3","exact-half-clip"
+"I2","阅读点B","50","借阅人次","10","5","exact-half-clip"
+"I3","阅读点C","25","借阅人次","10","2.5","exact-half-clip"

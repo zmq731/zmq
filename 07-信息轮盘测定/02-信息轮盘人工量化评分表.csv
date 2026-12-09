@@ -1,0 +1,13 @@
+axis,pole,score,evidence,reviewer,review_date,status
+1,抽象,,,,,pending-human-review
+1,模拟,,,,,pending-human-review
+2,实用,,,,,pending-human-review
+2,修饰,,,,,pending-human-review
+3,致密,,,,,pending-human-review
+3,稀疏,,,,,pending-human-review
+4,多维,,,,,pending-human-review
+4,一维,,,,,pending-human-review
+5,创新,,,,,pending-human-review
+5,通用,,,,,pending-human-review
+6,简洁,,,,,pending-human-review
+6,冗余,,,,,pending-human-review

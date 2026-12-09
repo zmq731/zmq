@@ -1,0 +1,8 @@
+tmp/
+output/
+*.zip
+*.bundle
+tools/*
+!tools/check-review.mjs
+.env
+.env.*

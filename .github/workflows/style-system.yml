@@ -1,10 +1,8 @@
-name: Style system checks
+name: Course repository checks
 on:
   push:
     paths:
-      - '06-通用视觉风格克隆系统/**'
-      - '**/*.md'
-      - 'tools/check-review.mjs'
+      - '**'
       - 'package.json'
       - '.github/workflows/style-system.yml'
   pull_request:

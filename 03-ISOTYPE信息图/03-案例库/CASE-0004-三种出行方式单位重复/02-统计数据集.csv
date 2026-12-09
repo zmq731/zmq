@@ -1,0 +1,4 @@
+"record_id","category","raw_value","unit","symbol_unit","displayed_symbols","rounding_rule"
+"I1","步行","20","出行人次","5","4","exact-half-clip"
+"I2","骑行","35","出行人次","5","7","exact-half-clip"
+"I3","公交","15","出行人次","5","3","exact-half-clip"

@@ -1,0 +1,15 @@
+{
+  "subject": "城市阅读节海报",
+  "category": "poster",
+  "text": "城市阅读节\nREAD TOGETHER",
+  "state": "标题占上方三分之一",
+  "background": "三列网格",
+  "focus": "标题和书页符号",
+  "aspect_ratio": "2:3",
+  "english": {
+    "subject": "An urban reading festival poster",
+    "state": "Heading in the upper third",
+    "background": "Three-column grid",
+    "focus": "Heading and page symbol"
+  }
+}

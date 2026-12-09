@@ -1,0 +1,23 @@
+name: Style system checks
+on:
+  push:
+    paths:
+      - '06-通用视觉风格克隆系统/**'
+      - '**/*.md'
+      - 'tools/check-review.mjs'
+      - 'package.json'
+      - '.github/workflows/style-system.yml'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm test
+      - run: npm run check:docs

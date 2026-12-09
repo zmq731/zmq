@@ -4,5 +4,9 @@ output/
 *.bundle
 tools/*
 !tools/check-review.mjs
+!tools/course-data.mjs
+!tools/build-course-cases.mjs
+!tools/render-course-assets.mjs
+!tools/course.test.mjs
 .env
 .env.*

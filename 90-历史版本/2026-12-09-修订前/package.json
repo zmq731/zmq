@@ -1,0 +1,12 @@
+{
+  "name": "zmq-style-clone-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable bilingual style profiles and four-version prompt compiler",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"06-通用视觉风格克隆系统/05-工具/tests/system.test.mjs\"",
+    "check:docs": "node tools/check-review.mjs"
+  }
+}

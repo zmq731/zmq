@@ -1,0 +1,4 @@
+"record_id","category","raw_value","unit","symbol_unit","displayed_symbols","rounding_rule"
+"I1","第一期","80","新增图书","20","4","exact-half-clip"
+"I2","第二期","120","新增图书","20","6","exact-half-clip"
+"I3","第三期","60","新增图书","20","3","exact-half-clip"

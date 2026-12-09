@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "style_id": "SC-0001",
+    "style_name": "Three-color geometric stencil print",
+    "style_fingerprint": "cbad13cdaa3931fdd24f592883086d31676251d4b0b6f09b639307594e9c2a12",
+    "current_mode": "style_application",
+    "lock_mode": "balanced",
+    "locked_fields": [
+      "01",
+      "02",
+      "03",
+      "06",
+      "07",
+      "09",
+      "11",
+      "16"
+    ],
+    "adaptive_fields": [
+      "04",
+      "05",
+      "08",
+      "10",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "excluded_source_content": [
+      "teapot",
+      "cup",
+      "tea leaf"
+    ],
+    "evidence_status": {
+      "10": "observed",
+      "11": "inferred",
+      "12": "observed",
+      "13": "observed",
+      "14": "unknown",
+      "15": "inferred",
+      "16": "inferred",
+      "01": "observed",
+      "02": "observed",
+      "03": "observed",
+      "04": "inferred",
+      "05": "inferred",
+      "06": "observed",
+      "07": "observed",
+      "08": "observed",
+      "09": "observed"
+    },
+    "subject_translation": "request_translations; exact text and data preserved"
+  },
+  "fixed_style": {
+    "fields": {
+      "01_Medium and stance": "Flat stencil-print geometry with a restrained editorial stance; thin structural lines over large lineless color masses",
+      "02_Color grammar": "Warm off-white ground, teal masses and vermilion accents; target weights about 85:13:2; shade with same-hue linework, without pure black or extra saturated hues",
+      "03_Lighting logic": "Even flat illumination, no cast shadows or specular highlights; separate layers through adjacent color masses",
+      "04_Composition": "Slightly left-weighted composition with breathing room on the right; an implicit three-column grid and flat frontal space without fixed object coordinates",
+      "05_Scale relationships": "Primary forms about twice as wide than secondary marks; simplify non-data shapes without exaggerating quantitative lengths or areas",
+      "06_Shape and line": "Use lineless masses and 2–3px monoline inner structures at a 900px reference width; round turns and line caps",
+      "07_Hard soft and lost edges": "Hard edges at primary and secondary levels, differentiated by stroke width; zero soft or lost edges, without blur or dissolution",
+      "08_Finish allocation": "Keep a few structural details at the focal region; reduce peripheral marks to silhouettes and short lines; avoid uniformly dense detail",
+      "09_Material and texture": "Matte uncoated stock with low-intensity stippled grain; no heavy stains, vignette or distressed borders",
+      "10_Subject context relationship": "Isolate the subject on a light ground; imply context with sparse lines and small blocks without copying source props",
+      "11_Information density": "Low to medium density with details clustered around the main form; target 70–85% outer whitespace; never add decorative pseudo-data",
+      "12_Visual anchor": "Use one small vermilion accent as the first fixation; move it with the new subject while retaining a single focal hierarchy",
+      "13_Visual tension": "Contrast open light ground with compact masses, broad fills with fine lines, and a restrained three-color system with one warm accent",
+      "14_Layout and typography": "When text is required use legible sans serif with heading/body/label scale 2:1:0.8; typeset separately and keep it off key contours and data",
+      "15_Symbol geometry": "Unify round line caps and geometric simplification; keep equivalent symbols consistent; map chart values strictly from data",
+      "16_Negative constraints": "No photorealistic 3D, ray-traced metal, extra neon hues, glossy plastic gradients, arbitrary flourishes, garbled text or distorted scales; exclude automatic source-content carryover without banning nouns explicitly requested by a new subject"
+    },
+    "metrics": {
+      "palette": [
+        {
+          "role": "ground",
+          "hex": "#F5F0E6",
+          "weight": 0.85
+        },
+        {
+          "role": "primary",
+          "hex": "#246A68",
+          "weight": 0.13
+        },
+        {
+          "role": "accent",
+          "hex": "#CC563D",
+          "weight": 0.02
+        }
+      ],
+      "whitespace": [
+        0.7,
+        0.85
+      ],
+      "stroke_px": [
+        2,
+        3
+      ],
+      "texture_strength": [
+        0.02,
+        0.06
+      ]
+    }
+  },
+  "adaptive_translation": {
+    "target_category": "product",
+    "color_projection": "Project local colors into ground #F5F0E6 85.0%, primary #246A68 13.0%, accent #CC563D 2.0%; retain recognizability through value and shape",
+    "material_translation": "Render new materials using fields 01, 06, 07 and 09; do not introduce realistic reflections or extra light sources",
+    "density_reflow": "Target 70–85% whitespace; group numerous elements and use same-medium texture for sparse subjects; never invent data or obscure text; adapt viewpoint and framing to the subject",
+    "focal_transfer": "Prioritize silhouette, seams and structural turns; translate metal and glass through template marks and reserved ground",
+    "conflict_priority": "Accurate data, scales, semantic encoding and legible text > style locks > decoration; disclose conflicts rather than silently corrupting information"
+  },
+  "variable_subject": {
+    "subject": "A stainless steel insulated flask",
+    "state": "Lid slightly open",
+    "background": "Clean light ground",
+    "focus": "Rim and structural seams",
+    "aspect_ratio": "3:2",
+    "text": "",
+    "data": [],
+    "series": null
+  }
+}
