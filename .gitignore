@@ -4,3 +4,5 @@ output/
 *.bundle
 tools/*
 !tools/check-review.mjs
+.env
+.env.*

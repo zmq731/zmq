@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-0001",
+  "name": {
+    "zh": "三色几何模板印刷",
+    "en": "Three-color geometric stencil print"
+  },
+  "source": {
+    "type": "original-demo",
+    "label": "几何茶器-教学样例.svg；本作业自制，无第三方参考图",
+    "category": "product",
+    "aspect_ratio": "3:2",
+    "limitations": "确定性SVG用于说明流程。参数含观察、设计目标和推断；未做外部生图模型视觉保真验收，不代表老师指定风格。"
+  },
+  "excluded_content": [
+    {
+      "zh": "茶壶",
+      "en": "teapot",
+      "replacement": {
+        "zh": "主几何体量",
+        "en": "primary geometric mass"
+      }
+    },
+    {
+      "zh": "杯子",
+      "en": "cup",
+      "replacement": {
+        "zh": "次级开口形",
+        "en": "secondary open form"
+      }
+    },
+    {
+      "zh": "茶叶",
+      "en": "tea leaf",
+      "replacement": {
+        "zh": "小面积强调形",
+        "en": "small accent shape"
+      }
+    }
+  ],
+  "fields": {
+    "10": {
+      "zh": "主体孤立于浅底，环境只用低密度线和小块建立关系，不复制原图道具",
+      "en": "Isolate the subject on a light ground; imply context with sparse lines and small blocks without copying source props",
+      "confidence": "observed",
+      "evidence": "主体与底分离，右侧辅助标记不构成完整场景"
+    },
+    "11": {
+      "zh": "中低密度，细节集中在主形周围，外围留白目标70%–85%；不向统计图添加伪数据装饰",
+      "en": "Low to medium density with details clustered around the main form; target 70–85% outer whitespace; never add decorative pseudo-data",
+      "confidence": "inferred",
+      "evidence": "留白为人工估计范围，未做像素分割测量"
+    },
+    "12": {
+      "zh": "以单个小面积朱红块形成首眼锚点，锚点随目标主题迁移，保持单一主焦点",
+      "en": "Use one small vermilion accent as the first fixation; move it with the new subject while retaining a single focal hierarchy",
+      "confidence": "observed",
+      "evidence": "SVG仅设置一处集中朱红区域"
+    },
+    "13": {
+      "zh": "以大面积浅底对比紧凑色块，粗色块对比细线，克制三色对比单一暖色强调",
+      "en": "Contrast open light ground with compact masses, broad fills with fine lines, and a restrained three-color system with one warm accent",
+      "confidence": "observed",
+      "evidence": "由可见明暗、粗细、疏密关系归纳"
+    },
+    "14": {
+      "zh": "需要文字时使用清晰无衬线，标题/正文/标签字阶2:1:0.8；文字单独排版，不压在关键轮廓和数据上",
+      "en": "When text is required use legible sans serif with heading/body/label scale 2:1:0.8; typeset separately and keep it off key contours and data",
+      "confidence": "unknown",
+      "evidence": "原样例无文字；这是迁移时的默认工程约束，非从原图观测出的字体"
+    },
+    "15": {
+      "zh": "图符统一圆线端与几何简化等级；同义符号一致；图表数值严格按数据映射",
+      "en": "Unify round line caps and geometric simplification; keep equivalent symbols consistent; map chart values strictly from data",
+      "confidence": "inferred",
+      "evidence": "线端可观察；数据比例保护为信息图使用时的附加约束"
+    },
+    "16": {
+      "zh": "禁止写实3D、光追金属、额外霓虹色、渐变塑料光泽、随机花边、乱码和失真比例；源图剔除项不自动回流，新主题明确要求时可合法使用",
+      "en": "No photorealistic 3D, ray-traced metal, extra neon hues, glossy plastic gradients, arbitrary flourishes, garbled text or distorted scales; exclude automatic source-content carryover without banning nouns explicitly requested by a new subject",
+      "confidence": "inferred",
+      "evidence": "由媒介排他性制定的防跑偏约束，待真实生图检验"
+    },
+    "01": {
+      "zh": "平面模板印刷的几何色块；以清晰、克制的编辑视角观察对象；独特点为细线结构叠加大面积无描边色块",
+      "en": "Flat stencil-print geometry with a restrained editorial stance; thin structural lines over large lineless color masses",
+      "confidence": "observed",
+      "evidence": "自制SVG：主体由平面路径组成，填充与细线并用"
+    },
+    "02": {
+      "zh": "暖纸白主底、蓝绿主体、朱红点缀；约85:13:2的设计目标比例，暗部同色加线，不用纯黑或额外高饱和色",
+      "en": "Warm off-white ground, teal masses and vermilion accents; target weights about 85:13:2; shade with same-hue linework, without pure black or extra saturated hues",
+      "confidence": "observed",
+      "evidence": "SVG fill/stroke明确限定三色；比例为复用设计目标，非像素实测"
+    },
+    "03": {
+      "zh": "均匀平光，无真实投影，无镜面高光；用色块相邻关系分层",
+      "en": "Even flat illumination, no cast shadows or specular highlights; separate layers through adjacent color masses",
+      "confidence": "observed",
+      "evidence": "图中未设置投影与高光滤镜"
+    },
+    "04": {
+      "zh": "重心略偏左，右侧保留呼吸区；以三列隐形网格组织，平面正视，不锁定具体物体位置",
+      "en": "Slightly left-weighted composition with breathing room on the right; an implicit three-column grid and flat frontal space without fixed object coordinates",
+      "confidence": "inferred",
+      "evidence": "单幅布局可见；三列为抽象转译规则，不宣称系列共性"
+    },
+    "05": {
+      "zh": "主形约为次级标记的2倍宽；非数据造型允许简化，统计长度面积不得夸张",
+      "en": "Primary forms about twice as wide than secondary marks; simplify non-data shapes without exaggerating quantitative lengths or areas",
+      "confidence": "inferred",
+      "evidence": "由样例主次体量归纳的设计目标，非统计图比例"
+    },
+    "06": {
+      "zh": "大形用无描边色块，内结构用2–3px等宽线（900px宽基准）；转角圆钝，线端圆头",
+      "en": "Use lineless masses and 2–3px monoline inner structures at a 900px reference width; round turns and line caps",
+      "confidence": "observed",
+      "evidence": "SVG主线宽3px，辅助线2px，round cap/join"
+    },
+    "07": {
+      "zh": "主次边缘均为硬边，以线宽区分等级；软边与丢失边占比为零，不做模糊消融",
+      "en": "Hard edges at primary and secondary levels, differentiated by stroke width; zero soft or lost edges, without blur or dissolution",
+      "confidence": "observed",
+      "evidence": "SVG轮廓均清晰闭合，无模糊或边缘消融"
+    },
+    "08": {
+      "zh": "焦点处保留少量结构细节，外围只保留轮廓与短线；禁止均匀铺满细节",
+      "en": "Keep a few structural details at the focal region; reduce peripheral marks to silhouettes and short lines; avoid uniformly dense detail",
+      "confidence": "observed",
+      "evidence": "样例中主形有内线，外围仅标记"
+    },
+    "09": {
+      "zh": "哑光无涂布纸感，细点纹强度低；边界不做厚重脏污、暗角或破损",
+      "en": "Matte uncoated stock with low-intensity stippled grain; no heavy stains, vignette or distressed borders",
+      "confidence": "observed",
+      "evidence": "自制SVG有低透明度离散点纹"
+    }
+  },
+  "metrics": {
+    "palette": [
+      {
+        "role": "ground",
+        "hex": "#F5F0E6",
+        "weight": 0.85
+      },
+      {
+        "role": "primary",
+        "hex": "#246A68",
+        "weight": 0.13
+      },
+      {
+        "role": "accent",
+        "hex": "#CC563D",
+        "weight": 0.02
+      }
+    ],
+    "whitespace": [
+      0.7,
+      0.85
+    ],
+    "stroke_px": [
+      2,
+      3
+    ],
+    "texture_strength": [
+      0.02,
+      0.06
+    ]
+  }
+}

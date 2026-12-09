@@ -1,0 +1,20 @@
+{
+  "subject": "桌面时钟",
+  "category": "product",
+  "state": "完整展示外形",
+  "background": "干净的浅色底面",
+  "focus": "主体结构与轮廓",
+  "aspect_ratio": "3:2",
+  "english": {
+    "subject": "A desk clock",
+    "state": "Show the full form",
+    "background": "Clean light ground",
+    "focus": "Main structure and silhouette"
+  },
+  "mode": "strict",
+  "series": {
+    "index": 3,
+    "total": 3,
+    "shared_anchor": "左侧主形＋单处朱红强调＋右侧呼吸区"
+  }
+}

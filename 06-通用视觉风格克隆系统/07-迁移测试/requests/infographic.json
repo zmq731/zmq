@@ -1,0 +1,28 @@
+{
+  "subject": "社区通勤方式对比",
+  "category": "infographic",
+  "text": "演示数据，非调查结果",
+  "background": "横向比较图，标签外置",
+  "aspect_ratio": "4:3",
+  "data": [
+    {
+      "mode": "步行",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "mode": "骑行",
+      "value": 35,
+      "unit": "%"
+    },
+    {
+      "mode": "公交",
+      "value": 25,
+      "unit": "%"
+    }
+  ],
+  "english": {
+    "subject": "Comparison of neighborhood commuting modes",
+    "background": "Horizontal comparison chart with external labels"
+  }
+}
