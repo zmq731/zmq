@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300"><title>充电终端</title>
+<defs><linearGradient id="pshell" x1="0%" y1="0%" x2="100%" y2="38%"><stop offset="0" stop-color="#70AABA"/><stop offset="0.3333333333333333" stop-color="#F8FEFF"/><stop offset="0.6666666666666666" stop-color="#B5D3E3"/><stop offset="1" stop-color="#6692A7"/></linearGradient></defs><ellipse cx="160" cy="272" rx="138" ry="19" fill="#CCE3EA"/><path d="M38 245L157 232L212 258L89 278Z" stroke="none" stroke-width="1" fill="#789BAF" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M38 242L157 227L212 251L88 269Z" stroke="none" stroke-width="1" fill="#BBDAE0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M55 30L171 21L194 39L190 236L82 251L55 235Z" stroke="none" stroke-width="1" fill="url(#pshell)" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M55 30L86 45L85 251L55 235Z" stroke="none" stroke-width="1" fill="#6897AC" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M86 45L194 36L191 232L86 251Z" stroke="none" stroke-width="1" fill="url(#pshell)" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M95 54L184 46L183 126L94 135Z" stroke="none" stroke-width="1" fill="#0A3344" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M113 70L166 65L166 99L113 104Z" stroke="none" stroke-width="1" fill="#1C5964" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M120 84L156 81M120 93L144 91" stroke="#43F1D0" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="142" cy="115" r="5" fill="#43F1D0" stroke="none" stroke-width="1"/>
+<path d="M143 147L120 187L140 184L129 216L164 170L143 174L154 145Z" stroke="none" stroke-width="1" fill="#007A74" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M186 143C231 160 183 249 241 243S254 125 245 108" stroke="#072D42" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M186 143C231 160 183 249 241 243S254 125 245 108" stroke="#46758D" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M247 123L266 110L245 67L223 57L204 74L229 84Z" stroke="none" stroke-width="1" fill="#072D42" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M248 114L258 108L239 71L225 67L215 74L235 81Z" stroke="none" stroke-width="1" fill="#007A74" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M213 70L198 61L205 47L226 57Z" stroke="none" stroke-width="1" fill="#6688A4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M90 246L189 232" stroke="#007A74" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+
+</svg>

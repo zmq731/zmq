@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="610" viewBox="0 0 1600 610"><title>03-城市与浙江住户</title>
+<rect x="0" y="0" width="1600" height="610" fill="#FFFFFF" rx="0" />
+<text x="80" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#007A74" font-weight="700" text-anchor="start" letter-spacing="0">02</text>
+<path d="M150,52L150,85" stroke="#007A74" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="178" y="86" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="44" fill="#072D42" font-weight="800" text-anchor="start" letter-spacing="0">从城市线级看到城乡差异</text>
+<text x="1520" y="82" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="23" fill="#446274" font-weight="500" text-anchor="end" letter-spacing="0">城市线级与城乡住户分开看   ·   S15–S16</text>
+<text x="80" y="159" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="29" fill="#072D42" font-weight="700" text-anchor="start" letter-spacing="0">全国各线级城市的新能源乘用车占比</text>
+<text x="80" y="203" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">2025 年 1 月销量    /    条越长、颜色越深，占比越高</text>
+<path d="M800,134L800,508" stroke="#C7D9E1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="80" y="262" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">一线</text>
+<rect x="213" y="241" width="413" height="22" fill="#DCE9ED" rx="0" />
+<rect x="213" y="241" width="384.09" height="22" fill="#006764" rx="0" id="mark-region-C0"/>
+<text x="744" y="263" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">46.5%</text>
+<text x="80" y="307" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">新一线</text>
+<rect x="213" y="286" width="413" height="22" fill="#DCE9ED" rx="0" />
+<rect x="213" y="286" width="373.352" height="22" fill="#00746F" rx="0" id="mark-region-C1"/>
+<text x="744" y="308" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">45.2%</text>
+<text x="80" y="352" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">二线</text>
+<rect x="213" y="331" width="413" height="22" fill="#DCE9ED" rx="0" />
+<rect x="213" y="331" width="335.356" height="22" fill="#00827C" rx="0" id="mark-region-C2"/>
+<text x="744" y="353" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">40.6%</text>
+<text x="80" y="397" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">三线</text>
+<rect x="213" y="376" width="413" height="22" fill="#DCE9ED" rx="0" />
+<rect x="213" y="376" width="316.358" height="22" fill="#008F89" rx="0" id="mark-region-C3"/>
+<text x="744" y="398" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">38.3%</text>
+<text x="80" y="442" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">四线</text>
+<rect x="213" y="421" width="413" height="22" fill="#DCE9ED" rx="0" />
+<rect x="213" y="421" width="261.016" height="22" fill="#28A6A0" rx="0" id="mark-region-C4"/>
+<text x="744" y="443" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">31.6%</text>
+<text x="80" y="487" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">五线</text>
+<rect x="213" y="466" width="413" height="22" fill="#DCE9ED" rx="0" />
+<rect x="213" y="466" width="224.672" height="22" fill="#65BCB9" rx="0" id="mark-region-C5"/>
+<text x="744" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">27.2%</text>
+<text x="849" y="159" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="29" fill="#072D42" font-weight="700" text-anchor="start" letter-spacing="0">浙江居民的家用汽车</text>
+<text x="849" y="203" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">2025 年末    /    城镇和农村分别统计</text>
+<text x="849" y="251" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="700" text-anchor="start" letter-spacing="0">每百户拥有的新能源车（辆）</text>
+<text x="850" y="293" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">城镇</text>
+<rect x="954" y="274" width="395" height="19" fill="#DAE8EC" rx="0" />
+<rect x="954" y="274" width="385.125" height="19" fill="#1164BC" rx="0" id="mark-region-UN25"/>
+<text x="1518" y="294" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#1164BC" font-weight="700" text-anchor="end" letter-spacing="0">11.7</text>
+<text x="850" y="332" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">农村</text>
+<rect x="954" y="313" width="395" height="19" fill="#DAE8EC" rx="0" />
+<rect x="954" y="313" width="269.917" height="19" fill="#007A74" rx="0" id="mark-region-RN25"/>
+<text x="1518" y="333" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#007A74" font-weight="700" text-anchor="end" letter-spacing="0">8.2</text>
+<text x="849" y="396" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="700" text-anchor="start" letter-spacing="0">新能源车占家用汽车的比重（估算）</text>
+<text x="850" y="438" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">城镇</text>
+<rect x="954" y="419" width="395" height="19" fill="#DAE8EC" rx="0" />
+<rect x="954" y="419" width="306.125" height="19" fill="#1164BC" rx="0" id="mark-region-UP25"/>
+<text x="1518" y="439" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#1164BC" font-weight="700" text-anchor="end" letter-spacing="0">15.5%</text>
+<text x="850" y="477" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">农村</text>
+<rect x="954" y="458" width="395" height="19" fill="#DAE8EC" rx="0" />
+<rect x="954" y="458" width="327.85" height="19" fill="#007A74" rx="0" id="mark-region-RP25"/>
+<text x="1518" y="478" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#007A74" font-weight="700" text-anchor="end" letter-spacing="0">16.6%</text>
+<path d="M80,524L1520,524" stroke="#B8CED6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="80" y="571" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">城镇每百户多 3.5 辆新能源车。农村每百户家用车共 49.3 辆，少于城镇的 75.5 辆，换算后新能源车占比略高。</text>
+
+</svg>

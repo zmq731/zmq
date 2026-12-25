@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520"><title>05-选车意向</title>
+<rect x="0" y="0" width="1600" height="520" fill="#FFFFFF" rx="0" />
+<text x="80" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#007A74" font-weight="700" text-anchor="start" letter-spacing="0">04</text>
+<path d="M150,52L150,85" stroke="#007A74" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="178" y="86" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="44" fill="#072D42" font-weight="800" text-anchor="start" letter-spacing="0">选车时，人们在意什么？</text>
+<text x="1520" y="82" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="23" fill="#446274" font-weight="500" text-anchor="end" letter-spacing="0">购买意向调查   ·   S20–S22</text>
+<text x="80" y="156" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="29" fill="#072D42" font-weight="700" text-anchor="start" letter-spacing="0">倾向购买哪种动力车型？</text>
+<text x="80" y="197" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="23" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">2026 年 12 月发布    /    中青报、问卷网    /    2004 人</text>
+<text x="80" y="253" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="550" text-anchor="start" letter-spacing="0">纯电动</text>
+<rect x="227" y="232" width="361.05" height="23" fill="#007A74" rx="0" id="mark-survey-M0"/>
+<text x="748" y="254" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">43.5%</text>
+<text x="80" y="302" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="550" text-anchor="start" letter-spacing="0">插电混动</text>
+<rect x="227" y="281" width="239.04" height="23" fill="#5186AB" rx="0" id="mark-survey-M1"/>
+<text x="748" y="303" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">28.8%</text>
+<text x="80" y="351" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="550" text-anchor="start" letter-spacing="0">传统燃油</text>
+<rect x="227" y="330" width="145.25" height="23" fill="#5186AB" rx="0" id="mark-survey-M2"/>
+<text x="748" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">17.5%</text>
+<text x="80" y="400" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="550" text-anchor="start" letter-spacing="0">增程式</text>
+<rect x="227" y="379" width="43.16" height="23" fill="#5186AB" rx="0" id="mark-survey-M3"/>
+<text x="748" y="401" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">5.2%</text>
+<text x="80" y="449" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="550" text-anchor="start" letter-spacing="0">不确定</text>
+<rect x="227" y="428" width="41.5" height="23" fill="#5186AB" rx="0" id="mark-survey-M4"/>
+<text x="748" y="450" font-family="Arial, Liberation Sans, sans-serif" font-size="28" fill="#072D42" font-weight="700" text-anchor="end" letter-spacing="0">5.0%</text>
+<path d="M800,129L800,470" stroke="#C7D9E1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="850" y="156" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="29" fill="#072D42" font-weight="700" text-anchor="start" letter-spacing="0">同一问卷中，哪些因素最受关注？</text>
+<text x="850" y="195" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="23" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">各项可同时选择</text>
+<text x="850" y="263" font-family="Arial, Liberation Sans, sans-serif" font-size="48" fill="#1164BC" font-weight="700" text-anchor="start" letter-spacing="0">62.7%</text>
+<text x="850" y="306" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">安全性能</text>
+<text x="1082" y="263" font-family="Arial, Liberation Sans, sans-serif" font-size="48" fill="#1164BC" font-weight="700" text-anchor="start" letter-spacing="0">61.0%</text>
+<text x="1082" y="306" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">价格与性价比</text>
+<text x="1314" y="263" font-family="Arial, Liberation Sans, sans-serif" font-size="48" fill="#1164BC" font-weight="700" text-anchor="start" letter-spacing="0">59.7%</text>
+<text x="1314" y="306" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">续航或油耗</text>
+<path d="M850,337L1518,337" stroke="#C7D9E1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="850" y="385" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="700" text-anchor="start" letter-spacing="0">另一份问卷   /   2025 年高校汽车赛事人群</text>
+<text x="850" y="433" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="25" fill="#072D42" font-weight="500" text-anchor="start" letter-spacing="0">选 10–20 万元的占 33.7%，20–30 万元占 35.1%。</text>
+<text x="850" y="475" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">两个价位合计 68.8%，仅代表该问卷受访者。</text>
+
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="470" viewBox="0 0 1600 470"><title>04-充电设施构成</title>
+<rect x="0" y="0" width="1600" height="470" fill="#FFFFFF" rx="0" />
+<text x="80" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#007A74" font-weight="700" text-anchor="start" letter-spacing="0">03</text>
+<path d="M150,52L150,85" stroke="#007A74" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="178" y="86" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="44" fill="#072D42" font-weight="800" text-anchor="start" letter-spacing="0">充电枪分布在哪里？</text>
+<text x="1520" y="82" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="23" fill="#446274" font-weight="500" text-anchor="end" letter-spacing="0">全国总量与两地样本   ·   S17–S19</text>
+<text x="429" y="157" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="28" fill="#072D42" font-weight="750" text-anchor="start" letter-spacing="0">全国</text>
+<text x="429" y="191" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="22" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">2026 年 11 月末</text>
+<text x="710" y="152" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="650" text-anchor="start" letter-spacing="0">公共 534.1 万个  ·  20.5%</text>
+<text x="1520" y="152" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="650" text-anchor="end" letter-spacing="0">私人 2072.5 万个  ·  79.5%</text>
+<rect x="710" y="170" width="166.05" height="22" fill="#007A74" rx="0" id="mark-charge-PUBP"/>
+<rect x="876.05" y="170" width="643.95" height="22" fill="#91BDDB" rx="0" id="mark-charge-PRIP"/>
+<text x="429" y="250" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="28" fill="#072D42" font-weight="750" text-anchor="start" letter-spacing="0">浙江莲都</text>
+<text x="429" y="284" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="22" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">2023 年末</text>
+<text x="710" y="245" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="650" text-anchor="start" letter-spacing="0">城区 1008 个  ·  89.8%</text>
+<text x="1520" y="245" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="650" text-anchor="end" letter-spacing="0">乡村 114 个  ·  10.2%</text>
+<rect x="710" y="263" width="727.38" height="22" fill="#007A74" rx="0" id="mark-charge-LUP"/>
+<rect x="1437.38" y="263" width="82.62" height="22" fill="#91BDDB" rx="0" id="mark-charge-LRP"/>
+<text x="429" y="343" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="28" fill="#072D42" font-weight="750" text-anchor="start" letter-spacing="0">辽宁盘锦</text>
+<text x="429" y="377" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="22" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">2025 年末</text>
+<text x="710" y="338" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="650" text-anchor="start" letter-spacing="0">直流快充  ·  65%</text>
+<text x="1520" y="338" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="26" fill="#072D42" font-weight="650" text-anchor="end" letter-spacing="0">交流慢充  ·  35%</text>
+<rect x="710" y="356" width="526.5" height="22" fill="#007A74" rx="0" id="mark-charge-F"/>
+<rect x="1236.5" y="356" width="283.5" height="22" fill="#91BDDB" rx="0" id="mark-charge-S"/>
+<text x="80" y="442" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#446274" font-weight="500" text-anchor="start" letter-spacing="0">每行合计 100%。莲都城区每平方公里有 24 个公共充电枪，各乡镇均有充电站。盘锦按公共充电终端统计。</text>
+
+</svg>

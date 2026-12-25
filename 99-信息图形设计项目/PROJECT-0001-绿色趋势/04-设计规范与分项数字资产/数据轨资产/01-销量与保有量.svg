@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="235" viewBox="0 0 1600 235"><title>01-销量与保有量</title>
+<rect x="0" y="0" width="1600" height="235" fill="#072D42" rx="0" />
+<text x="80" y="109" font-family="Arial, Liberation Sans, sans-serif" font-size="92" fill="#43F1D0" font-weight="700" text-anchor="start" letter-spacing="-2">47.9%</text>
+<text x="417" y="61" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="30" fill="#FFFFFF" font-weight="700" text-anchor="start" letter-spacing="0">2025 年新车销量中</text>
+<text x="417" y="106" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="25" fill="#D0ECF4" font-weight="500" text-anchor="start" letter-spacing="0">新能源车 1649 万辆</text>
+<rect x="80" y="139" width="696" height="16" fill="#397080" rx="0" />
+<rect x="80" y="139" width="333.384" height="16" fill="#43F1D0" rx="0" id="mark-compare-P2025"/>
+<path d="M149.6,139L149.6,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M219.2,139L219.2,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M288.8,139L288.8,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M358.4,139L358.4,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M428,139L428,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M497.6,139L497.6,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M567.2,139L567.2,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M636.8,139L636.8,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M706.4,139L706.4,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="824" y="109" font-family="Arial, Liberation Sans, sans-serif" font-size="92" fill="#C0E7FC" font-weight="700" text-anchor="start" letter-spacing="-2">12.01%</text>
+<text x="1161" y="61" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="30" fill="#FFFFFF" font-weight="700" text-anchor="start" letter-spacing="0">2025 年末汽车保有量中</text>
+<text x="1161" y="106" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="25" fill="#D0ECF4" font-weight="500" text-anchor="start" letter-spacing="0">新能源车 4397 万辆</text>
+<rect x="824" y="139" width="696" height="16" fill="#397080" rx="0" />
+<rect x="824" y="139" width="83.59" height="16" fill="#C0E7FC" rx="0" id="mark-compare-STP"/>
+<path d="M893.6,139L893.6,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M963.2,139L963.2,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1032.8,139L1032.8,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1102.4,139L1102.4,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1172,139L1172,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1241.6,139L1241.6,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1311.2,139L1311.2,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1380.8,139L1380.8,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1450.4,139L1450.4,155" stroke="#124558" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="80" y="202" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="23" fill="#CDE6EC" font-weight="500" text-anchor="start" letter-spacing="0">2025 年全国数据    /    两条底轨均为 100%，每格 10 个百分点。车企销量含出口，保有量按公安登记。</text>
+<text x="1520" y="202" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#D1F0F4" font-weight="600" text-anchor="end" letter-spacing="0">S11   /   S14</text>
+
+</svg>
